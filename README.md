@@ -1,10 +1,9 @@
 # MATSCI123-Electronic-Materials-Processing
 
 ## Textbook Source 
-Dopants and Defects in Semiconductors 
-Electronic Properties of Materials (Rolf E. Hummel)
-Materials Science of Thin Films. Deposition and Structure (Ohring)
-
+- McCluskey, M. D., & Haller, E. E. (2012). Dopants and defects in semiconductors. CRC Press.Electronic Properties of Materials (Rolf E. Hummel)
+- Hummel, R. E. (2011). Electronic properties of materials (4th ed.). Springer.
+- Ohring, M. (2002). Materials science of thin films: Deposition and structure (2nd ed.). Academic Press
 ## Concepts
 Solid State Physics (Band, defects in semiconductor and oxides,) -> bulk semiconductor crystal growth and processing : doping , diffusion , implantation -> thin film deposition and processing -> Material Analysis and Characterization
 
