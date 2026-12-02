@@ -2249,7 +2249,8 @@ $$
 The first factor is the homogeneous nucleation barrier for a full sphere. The shape factor $f(\theta)$ accounts for the spherical-cap geometry and the replacement of exposed substrate area. In this model, decreasing $\theta$ reduces the barrier while the critical radius of curvature stays the same for finite caps.
 
 ## 4. Wetting limits
-<img width="1194" height="651" alt="image" src="https://github.com/user-attachments/assets/50c127c7-5d9e-4a03-b479-cc2f7966942f" />
+
+![wettinglimit.jpeg](wettinglimit.jpeg)
 
 
 Let $D=\gamma_{sv}-\gamma_{fs}$.
