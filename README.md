@@ -128,7 +128,7 @@ Two form of Ideal gas density, 1 use **number density of gas molecule** n per **
 
 
 ### 2: Create Vacuum Chamber system by cryopump with aperture and Mechanical Pump by pressure difference for Pulsed Laser Deposition
-<img width="591" height="599" alt="Screenshot 2026-12-02 at 11 08 15 AM" src="https://github.com/user-attachments/assets/5a5d73f8-357c-4f73-bc9f-449eaf586bb4" />
+<img width="591" height="599" alt="Screenshot 2026-12-02 at 11 08  AM" src="https://github.com/user-attachments/assets/5a5d73f8-357c-4f73-bc9f-449eaf586bb4" />
 
 
 ### 3: Deposition Rate 
@@ -599,7 +599,7 @@ $$
 
 #### 2.8.5 Homework Practice — Q6: Phosphorus doping and boron counter-doping
 
-**Given (silicon):** $n_i(300\,\mathrm K)=1.0\times10^{10}\,\mathrm{cm^{-3}}$, $E_g=1.12\,\mathrm{eV}$, $N_D=N_P=1.0\times10^{15}\,\mathrm{cm^{-3}}$. Use $k_B=8.61733\times10^{-5}\,\mathrm{eV/K}$, $N_C(300\,\mathrm K)=2.8\times10^{19}\,\mathrm{cm^{-3}}$, and $N_V(300\,\mathrm K)=1.04\times10^{19}\,\mathrm{cm^{-3}}$. Assume full dopant ionization throughout.
+**Given (silicon):** $n_i(300\,\mathrm K)=1.0\times10^{10}\,\mathrm{cm^{-3}}$, $E_g=1.12\,\mathrm{eV}$, $N_D=N_P=1.0\times10^{}\,\mathrm{cm^{-3}}$. Use $k_B=8.61733\times10^{-5}\,\mathrm{eV/K}$, $N_C(300\,\mathrm K)=2.8\times10^{19}\,\mathrm{cm^{-3}}$, and $N_V(300\,\mathrm K)=1.04\times10^{19}\,\mathrm{cm^{-3}}$. Assume full dopant ionization throughout.
 
 **(a) Is phosphorus a donor or acceptor?**  
 Phosphorus is a Group V element with five valence electrons; substituting it for Group IV silicon introduces a shallow donor level. The wafer is **N-type** before counter-doping.
@@ -607,7 +607,7 @@ Phosphorus is a Group V element with five valence electrons; substituting it for
 **(b) Find $n$, $p$, and $E_C-E_F$ at 300 K.**
 
 $$
-\boxed{n\simeq N_D=1.00\times10^{15}\,\mathrm{cm^{-3}}}
+\boxed{n\simeq N_D=1.00\times10^{}\,\mathrm{cm^{-3}}}
 $$
 
 $$
@@ -617,7 +617,7 @@ $$
 $$
 \begin{aligned}
 E_C-E_F&=k_BT\ln\!\left(\frac{N_C}{n}\right)\\
-&=(8.61733\times10^{-5})(300)\ln\!\left(\frac{2.8\times10^{19}}{1.0\times10^{15}}\right)\\
+&=(8.61733\times10^{-5})(300)\ln\!\left(\frac{2.8\times10^{19}}{1.0\times10^{}}\right)\\
 &\boxed{\simeq0.265\,\mathrm{eV}.}
 \end{aligned}
 $$
@@ -634,7 +634,7 @@ $$
 $$
 \begin{aligned}
 p&=(1.0\times10^{10})\exp\!\left(\frac{0.35}{(8.61733\times10^{-5})(300)}\right)\\
-&\boxed{\simeq7.58\times10^{15}\,\mathrm{cm^{-3}}.}
+&\boxed{\simeq7.58\times10^{}\,\mathrm{cm^{-3}}.}
 \end{aligned}
 $$
 
@@ -645,10 +645,10 @@ p-n=N_B-N_P
 $$
 
 $$
-\boxed{N_B=p-n+N_P\simeq8.58\times10^{15}\,\mathrm{cm^{-3}}.}
+\boxed{N_B=p-n+N_P\simeq8.58\times10^{}\,\mathrm{cm^{-3}}.}
 $$
 
-**Why the earlier $7.97\times10^{15}$ answer was inconsistent:** It estimated $E_i-E_V\simeq E_g/2$ while simultaneously using an independent $N_V$. The exact $E_i$ follows $p=n_i$, i.e. $E_i-E_V=k_BT\ln(N_V/n_i)\simeq0.537$ eV for the given constants, rather than $0.560$ eV. In particular, $p=n_i e^{0.35/k_BT}$ is sufficient here.
+**Why the earlier $7.97\times10^{}$ answer was inconsistent:** It estimated $E_i-E_V\simeq E_g/2$ while simultaneously using an independent $N_V$. The exact $E_i$ follows $p=n_i$, i.e. $E_i-E_V=k_BT\ln(N_V/n_i)\simeq0.537$ eV for the given constants, rather than $0.560$ eV. In particular, $p=n_i e^{0.35/k_BT}$ is sufficient here.
 
 **(d) Find $E_C-E_F$ at 600 K for the counter-doped wafer; keep $E_g$ constant.**
 
@@ -672,11 +672,11 @@ n_i(600)&=\sqrt{N_C(600)N_V(600)}\exp\!\left(-\frac{E_g}{2k_B(600)}\right)\\
 \end{aligned}
 $$
 
-Net acceptor concentration from part (c): $\Delta N=N_B-N_D\simeq7.58\times10^{15}\,\mathrm{cm^{-3}}$. Apply $p-n=\Delta N$ and $np=n_i(600)^2$:
+Net acceptor concentration from part (c): $\Delta N=N_B-N_D\simeq7.58\times10^{}\,\mathrm{cm^{-3}}$. Apply $p-n=\Delta N$ and $np=n_i(600)^2$:
 
 $$
 \boxed{p=\frac{\Delta N+\sqrt{\Delta N^2+4n_i(600)^2}}2
-\simeq7.70\times10^{15}\,\mathrm{cm^{-3}}.}
+\simeq7.70\times10^{}\,\mathrm{cm^{-3}}.}
 $$
 
 $$
@@ -815,7 +815,7 @@ Example at $300\ \mathrm K$: $N_A=10^{18}$, $N_D=10^{17}$, $n_i=10^{10}\ \mathrm
 
 $$
 \phi_{bi}=0.02585\,\ln\left(\frac{10^{18}\cdot10^{17}}{(10^{10})^2}\right)
-=0.02585\ln(10^{15})\approx\boxed{0.893\ \mathrm V}.
+=0.02585\ln(10^{})\approx\boxed{0.893\ \mathrm V}.
 $$
 
 Therefore the corresponding band-edge energy rise is about $0.893\ \mathrm{eV}$. **The built-in potential does not appear as a directly measurable terminal voltage in an equilibrium closed circuit** because contact potentials elsewhere compensate it.
@@ -908,7 +908,7 @@ MSE 123 — Electronic Materials Processing. Consolidated study notes on effecti
 - [4.12 Electrical conductivity — Slide 18](#412-electrical-conductivity-slide-18)
 - [4.13 Forward and reverse bias — Slide 20](#413-forward-and-reverse-bias-slide-20)
 - [4.14 Reverse breakdown — Slide 21](#414-reverse-breakdown-slide-21)
-- [4.15 Metal–semiconductor junctions — Slide 19](#415-metalsemiconductor-junctions-slide-19)
+- [4. Metal–semiconductor junctions — Slide 19](#4-metalsemiconductor-junctions-slide-19)
 - [4.16 Schottky versus ohmic contacts](#416-schottky-versus-ohmic-contacts)
 - [4.17 Final connection to solar-cell design](#417-final-connection-to-solar-cell-design)
 - [4.18 Key equations from these slides](#418-key-equations-from-these-slides)
@@ -1759,7 +1759,7 @@ The crucial distinction is:
 
 Both mechanisms may contribute in real diodes.
 
-## 4.15 Metal–semiconductor junctions — Slide 19
+## 4. Metal–semiconductor junctions — Slide 19
 
 The next topic shifts from a PN junction, which joins two doped regions of the same semiconductor, to a metal–semiconductor junction.
 
@@ -2424,11 +2424,11 @@ The lecture cites Sections 4.7–4.11, pp. 87–92, and Chapter 8, p. 193 of *Do
 
 ## 13-2 · Impurity solubility and the aluminum–silicon contact
 
-**Solubility sketch.** Temperature $T$ is on the vertical axis, with the melting temperature marked at the top. The horizontal axis is the logarithm of impurity concentration, with labeled concentrations spanning roughly $10^{15}$ to $10^{21}\ \mathrm{cm^{-3}}$. Curves are labeled Au, Cu, Al, and P. The notes give the atomic density of silicon as approximately $5\times10^{22}\ \mathrm{cm^{-3}}$.
+**Solubility sketch.** Temperature $T$ is on the vertical axis, with the melting temperature marked at the top. The horizontal axis is the logarithm of impurity concentration, with labeled concentrations spanning roughly $10^{}$ to $10^{21}\ \mathrm{cm^{-3}}$. Curves are labeled Au, Cu, Al, and P. The notes give the atomic density of silicon as approximately $5\times10^{22}\ \mathrm{cm^{-3}}$.
 
-**P-type contact by alloying aluminum with silicon.** The cross-section sequence (Fig. 4.15 in the notes) shows aluminum on silicon, a local Al–Si melt, and a regrown p-type silicon region under the contact.
+**P-type contact by alloying aluminum with silicon.** The cross-section sequence (Fig. 4. in the notes) shows aluminum on silicon, a local Al–Si melt, and a regrown p-type silicon region under the contact.
 
-<img width="694" height="433" alt="Screenshot 2026-12-02 at 12 52 50 AM" src="https://github.com/user-attachments/assets/b7d62814-bd8f-490a-9258-e515c77a17b6" />
+<img width="694" height="433" alt="Screenshot 2026-12-02 at 12 52 50 AM" src="https://github.com/user-attachments/assets/b7d62814-bd8f-490a-9258-e5c77a17b6" />
 
 
 1. Start with an aluminum contact on the silicon surface.
@@ -2632,18 +2632,18 @@ Vacancy and self-interstitial populations affect diffusion. The notes give these
 **Quantum-well intermixing** is referenced in Section 8.8, p. 214. In AlGaAs/GaAs, Zn diffuses by a kick-out mechanism in the Ga sublattice, generating Ga and Al interstitials. This can lead to disordering. The notes also report quantum-well intermixing in Mg-doped InGaN/GaN.
 
 
-#  Lecture 14–15 Notes
+#  Lecture 14– Notes
 
 # Ion implantation, annealing, lithography, and plasma etching
 
-This transcription follows all ten pages of *Lecture 14-15 notes MSE 123 F26 10-21-26.pdf*. Each heading includes the original handwritten page label. Equations use GitHub-flavored Markdown math.
+This transcription follows all ten pages of *Lecture 14- notes MSE 123 F26 10-21-26.pdf*. Each heading includes the original handwritten page label. Equations use GitHub-flavored Markdown math.
 
 ## Lecture 14 — Ion implantation and annealing
 
 ### 14-1 · Ion implantation | October 21, 2026
 
 Textbook references in the notes: Section 4.9, p. 85, and basic concepts on p. 89.
-<img width="715" height="358" alt="Screenshot 2026-12-02 at 12 43 55 AM" src="https://github.com/user-attachments/assets/bf01af76-cdc8-444b-9abf-a946880a4c27" />
+<img width="7" height="358" alt="Screenshot 2026-12-02 at 12 43 55 AM" src="https://github.com/user-attachments/assets/bf01af76-cdc8-444b-9abf-a946880a4c27" />
 
 
 - Ion implantation is a nonequilibrium process for introducing dopants into a semiconductor host.
@@ -2688,7 +2688,7 @@ S_n(E)=\left(\frac{dE}{ds}\right)_n
 \left[\frac{M_1}{M_1+M_2}\right].
 $$
 
-The handwritten equation gives a factor of $2.8\times10^{-15}$ in parentheses. Subscript 1 refers to the ion, and subscript 2 refers to the host atom. $M$ is mass and $Z$ is atomic number.
+The handwritten equation gives a factor of $2.8\times10^{-}$ in parentheses. Subscript 1 refers to the ion, and subscript 2 refers to the host atom. $M$ is mass and $Z$ is atomic number.
 
 The electronic stopping relation is
 
@@ -2737,11 +2737,11 @@ $$
 - **End-of-range damage** refers to native defects formed beyond the implanted or amorphized region, deeper in the substrate.
 - Thermal annealing is used to heal the crystal.
 
-## Lecture 15 — Plasma etching
+## Lecture  — Plasma etching
 <img width="556" height="537" alt="Screenshot 2026-12-02 at 11 25 38 AM" src="https://github.com/user-attachments/assets/b26a362d-4555-428e-a713-4d66b510e755" />
 
 
-### 15-1 · Pattern transfer | November 2, 2026
+### -1 · Pattern transfer | November 2, 2026
 
 Reference in the notes: Ohring, Section 5.4, p. 233 and Fig. 5-13.
 
@@ -2754,7 +2754,7 @@ Deposition and layer modification establish the film stack. Patterning and etchi
 3. **Etching.** The notes give a resolution limit of a few micrometers for the liquid etchants discussed and identify reactive-ion etching as a way to improve pattern transfer.
 4. **Resist removal.** The remaining photoresist is removed after etching.
 
-### 15-2 · Plasma etching mechanisms, Section 5.4.3
+### -2 · Plasma etching mechanisms, Section 5.4.3
 
 Plasma etching removes material through physical and chemical processes. The first four categories are:
 
@@ -2768,7 +2768,7 @@ Plasma etching removes material through physical and chemical processes. The fir
 <img width="799" height="530" alt="Screenshot 2026-12-02 at 11 34 46 AM" src="https://github.com/user-attachments/assets/b78bb02f-8784-419d-bdd2-fd41b4e8104a" />
 
 
-### 15-3 · Reactive-ion etching and chlorine chemistry
+### -3 · Reactive-ion etching and chlorine chemistry
 
 **5. Reactive-ion etching.** The notes cite higher ion fluxes, corresponding to current densities of approximately $1$–$10\ \mathrm{mA/cm^2}$. Changing ion energy and pressure shifts the dominant removal mechanism.
 
@@ -2789,7 +2789,7 @@ e^-+\mathrm{Cl} &\rightarrow \mathrm{Cl}^+ + 2e^- \\
 \end{aligned}
 $$
 
-### 15-4 · Chlorine etch sequence and etch rate
+### -4 · Chlorine etch sequence and etch rate
 
 The remaining steps for chlorine etching of silicon are:
 
@@ -2820,11 +2820,9 @@ $C_F$ is the fluorine atom concentration in atoms per cubic centimeter, $T$ is a
 For fluorine etching of silicon dioxide:
 
 $$
-R_e(\mathrm{SiO}_2)
-=6.14\times10^{-13}\,T^{1/2}C_F
-\exp\!\left(-\frac{0.163\,\mathrm{eV}}{k_BT}\right)
-\quad [\text{Å/min}].
+R_e(\mathrm{SiO}_2) = 6.14 \times 10^{13} \, T^{1/2} \, C_F \exp\left(-\frac{0.163\,\mathrm{eV}}{k_B T}\right) \quad [\mathrm{\mathring{A}/min}]
 $$
+
 
 **Parameter (ii) — Selectivity.** For two materials $A$ and $B$, etch selectivity is
 
@@ -2879,7 +2877,11 @@ Based on the five problems and answer key in *Sample MSE_123_Assignment_5.pdf*.
 
 ## 1. Dopant diffusion in silicon
 
-### (a) Find the depth where the dopant concentration reaches $1.0\times10^{17}\ \mathrm{cm^{-3}}$
+### (a) Find the depth where the dopant concentration reaches 
+
+$$
+1.0\times10^{17}\ \mathrm{cm^{-3}}
+$$
 
 1. Divide the target concentration by the constant surface concentration.
 
@@ -2982,7 +2984,7 @@ Then divide the implant dose $Q$ by the Gaussian normalization factor.
 $$
 C_{\max}
 =\frac{Q}{\sqrt{2\pi}\,\sigma}
-=\frac{2.0\times10^{15}\ \mathrm{cm^{-2}}}
+=\frac{2.0\times10^{}\ \mathrm{cm^{-2}}}
        {\sqrt{2\pi}(2.0\times10^{-6}\ \mathrm{cm})}
 \approx\boxed{4.0\times10^{20}\ \mathrm{cm^{-3}}}.
 $$
