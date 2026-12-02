@@ -2239,5 +2239,239 @@ $$\boxed{|\mathcal E|\approx\frac{V}{d}=\frac{500\ \mathrm V}{5.0\ \mathrm{cm}}=
 | $\Phi_A/\Phi_B=Y_AC_A^S/(Y_BC_B^S)$ | Binary-alloy sputtered-flux ratio |
 | $C_A^S/C_B^S=(Y_B/Y_A)(C_A^{\mathrm{bulk}}/C_B^{\mathrm{bulk}})$ | Ideal steady-state surface composition |
 
+#  Lecture 14–15 Notes
+
+# Ion implantation, annealing, lithography, and plasma etching
+
+This transcription follows all ten pages of *Lecture 14-15 notes MSE 123 F26 10-21-26.pdf*. Each heading includes the original handwritten page label. Equations use GitHub-flavored Markdown math.
+
+## Lecture 14 — Ion implantation and annealing
+
+### 14-1 · Ion implantation | October 21, 2026
+
+Textbook references in the notes: Section 4.9, p. 85, and basic concepts on p. 89.
+
+- Ion implantation is a nonequilibrium process for introducing dopants into a semiconductor host.
+- Ions are accelerated to high energies and stopped by interactions with the host.
+- Rapid thermal processing heals crystal damage.
+- Ion energies of tens to hundreds of keV can produce dopant penetration depths on the order of tens of nanometers.
+
+At these energies, ions interact with host nuclei and with electrons of the ions and host atoms. Lindhard–Scharff–Schiøtt (LSS) theory describes nuclear and electronic energy losses.
+
+1. An energetic ion initially follows a relatively straight path, with electronic interactions or low-angle scattering.
+2. As the ion slows, nuclear or large-angle scattering becomes dominant and produces a random walk.
+3. Scattering makes the projected range smaller than the total path length. For low-energy light ions, the projected range can be about one-fifth of the total path. For high-energy heavy ions, a straighter trajectory can make the projected range approach the total path length.
+
+### 14-2 · Implant distribution and annealing of radiation damage
+
+To first order, implanted ion distributions are approximately Gaussian and centered on the projected range $R_p$. The projected range is a depth measured into the substrate. The total path follows the ion’s trajectory.
+
+Heating allows impurities to move into electrically active lattice sites while healing damage to the host.
+
+- M. Tamura, *Applied Physics Letters* **23**, 651 (1973), is cited for the effect of annealing on defect characteristics in phosphorus-implanted silicon.
+- Rapid thermal processing heals the crystal and activates dopants.
+- Thermal annealing can induce solid-phase epitaxy in layers modified by ion implantation.
+
+### 14-3 · Ion stopping and range
+
+Reference in the notes: Chue San Yoo, *Semiconductor Manufacturing Technology*.
+
+An ion entering a substrate loses energy through collisions with the electron cloud and host-atom nuclei. The notes write the energy-loss rate along the traveled path $s$ as
+
+$$
+\frac{dE}{ds}
+=
+\underbrace{\left(\frac{dE}{ds}\right)_n}_{\text{nuclear stopping}}
++
+\underbrace{\left(\frac{dE}{ds}\right)_{e^-}}_{\text{electronic stopping}}.
+$$
+
+The nuclear stopping relation is written as
+
+$$
+S_n(E)=\left(\frac{dE}{ds}\right)_n
+\propto \frac{Z_1 Z_2}{Z_1+Z_2}
+\left[\frac{M_1}{M_1+M_2}\right].
+$$
+
+The handwritten equation gives a factor of $2.8\times10^{-15}$ in parentheses. Subscript 1 refers to the ion, and subscript 2 refers to the host atom. $M$ is mass and $Z$ is atomic number.
+
+The electronic stopping relation is
+
+$$
+S_e(E)=\left(\frac{dE}{ds}\right)_{e^-}=kE^{1/2},
+$$
+
+where $k$ depends on the ion–host atom pair.
+
+Using the target atom number density $N_0$, the stopping-range integral takes the form
+
+$$
+R=\int_0^{s_{\mathrm{stop}}}ds
+=\frac{1}{N_0}\int_0^{E_{\mathrm{ion}}}\frac{dE}{S_n(E)+S_e(E)}.
+$$
+
+> **Transcription note.** The handwritten energy integral shows $R$ as its upper limit. The expression above uses the incident ion energy $E_{\mathrm{ion}}$ because the integration variable is energy. The factor $1/N_0$ corresponds to treating $S_n$ and $S_e$ as stopping cross sections in this integral.
+
+The notes give the following limiting dependences, with $C_1$ and $C_2$ as proportionality constants:
+
+| Incident energy regime | Range dependence |
+| --- | --- |
+| $E_{\mathrm{ion}}\gg E_{\mathrm{critical}}$ | $R\simeq C_1 E_{\mathrm{ion}}^{1/2}$ |
+| $E_{\mathrm{ion}}\ll E_{\mathrm{critical}}$ | $R=C_2E_{\mathrm{ion}}$ |
+
+Collisions are stochastic, so the stopping range has a distribution.
+
+### 14-4 · Gaussian implantation profile and end-of-range damage
+
+The implanted ion concentration at depth $x$ is approximated by
+
+$$
+N_i(x)=\frac{Q}{\sqrt{2\pi}\,\Delta R_p}
+\exp\!\left[-\frac{1}{2}\left(\frac{x-R_p}{\Delta R_p}\right)^2\right].
+$$
+
+| Symbol | Meaning |
+| --- | --- |
+| $N_i(x)$ | Implanted ion concentration at depth $x$ |
+| $Q$ | Total implanted ion dose per unit area |
+| $R_p$ | Projected ion range |
+| $\Delta R_p$ | Standard deviation of projected depth |
+
+- For the same ion and dose, increasing the implant energy $E_i$ increases both $R_p$ and $\Delta R_p$.
+- At the same implant energy $E_i$, increasing the ion mass $M_1$ decreases both $R_p$ and $\Delta R_p$ in the trend given by the notes.
+- **End-of-range damage** refers to native defects formed beyond the implanted or amorphized region, deeper in the substrate.
+- Thermal annealing is used to heal the crystal.
+
+## Lecture 15 — Plasma etching
+
+### 15-1 · Pattern transfer | November 2, 2026
+
+Reference in the notes: Ohring, Section 5.4, p. 233 and Fig. 5-13.
+
+Deposition and layer modification establish the film stack. Patterning and etching define features with specified lateral dimensions. The notes outline four steps.
+
+1. **Mask generation.** A patterned chromium (Cr) or iron oxide (written FeO) film on quartz is one example. An electron beam can write the pattern. The notes identify ASML as a leader in extreme ultraviolet (EUV) systems and describe molybdenum/silicon (Mo/Si) multilayer mirror optics that direct the beam onto an EUV photomask.
+2. **Printing.** The pattern image is transferred to a layer of photoresist. In the positive-resist example, light breaks down exposed resist and makes it soluble. In the negative-resist example, light polymerizes exposed resist and makes it insoluble.
+3. **Etching.** The notes give a resolution limit of a few micrometers for the liquid etchants discussed and identify reactive-ion etching as a way to improve pattern transfer.
+4. **Resist removal.** The remaining photoresist is removed after etching.
+
+### 15-2 · Plasma etching mechanisms, Section 5.4.3
+
+Plasma etching removes material through physical and chemical processes. The first four categories are:
+
+| Category | Mechanism |
+| --- | --- |
+| **1. Sputter etching** | Ions strike the surface and dislodge surface atoms. |
+| **2. Chemical etching** | Gas-phase species react with surface atoms and form volatile products. The plasma generates reactive species, such as fluorine atoms from $\mathrm{F_2}$, $\mathrm{NF_3}$, or $\mathrm{CF_4}$. The reaction depends on the target’s bonding environment and can remove atoms both horizontally and vertically, giving isotropic etching. |
+| **3. Accelerated ion-assisted etching** | Increasing the surface-normal component of ion energy generates surface defects and makes the surface more reactive. |
+| **4. Inhibitor ion-enhanced chemistry** | Inhibiting species interact with the surface and protect the sidewalls during ion-assisted etching, producing an anisotropic profile. |
+
+### 15-3 · Reactive-ion etching and chlorine chemistry
+
+**5. Reactive-ion etching.** The notes cite higher ion fluxes, corresponding to current densities of approximately $1$–$10\ \mathrm{mA/cm^2}$. Changing ion energy and pressure shifts the dominant removal mechanism.
+
+| Conditions described in the notes | Dominant behavior |
+| --- | --- |
+| About $1\ \mathrm{mTorr}$ and $1\ \mathrm{keV}$ | Physical sputtering. Surface etching tends to be anisotropic. |
+| Lower ion energy and around $50\ \mathrm{mTorr}$ | Ion-assisted etching through the surface-damage mechanism. Surface etching tends to be anisotropic. |
+| Around $1\ \mathrm{Torr}$ | High-pressure scattering causes ions to lose energy and suppresses their contribution. Other factors can also suppress ion energy. |
+
+**Silicon etching by chlorine, step 1.** Electron collisions generate reactive ions and radicals in the flowing plasma:
+
+$$
+\begin{aligned}
+e^-+\mathrm{Cl}_2 &\rightarrow \mathrm{Cl}_2^+ + 2e^- \\
+e^-+\mathrm{Cl}_2 &\rightarrow 2\mathrm{Cl}+e^- \\
+e^-+\mathrm{Cl} &\rightarrow \mathrm{Cl}^+ + 2e^- \\
+2e^-+\mathrm{Cl}_2 &\rightarrow 2\mathrm{Cl}^+ + 4e^-
+\end{aligned}
+$$
+
+### 15-4 · Chlorine etch sequence and etch rate
+
+The remaining steps for chlorine etching of silicon are:
+
+| Step | Process |
+| --- | --- |
+| **2. Transport to the film** | Reactive species diffuse or drift through the plasma to the film surface. |
+| **3. Adsorption** | Species such as $\mathrm{Cl_2^+}$, $\mathrm{Cl}$, and $\mathrm{Cl^+}$ interact with the silicon surface and produce adsorbed chlorine. |
+| **4. Surface diffusion** | Active ions and radicals move along the surface. |
+| **5. Surface reaction** | Chlorine reacts with film atoms and forms adsorbed by-products. An example is $\mathrm{Si}+n\mathrm{Cl}\rightarrow\mathrm{SiCl}_n\text{ (adsorbed)}$, with $n\sim4$. |
+| **6. Desorption** | Volatile products leave the film surface. Adsorbed $\mathrm{SiCl}_n$ enters the gas phase. |
+| **7. Transport and removal** | The etch by-products enter the plasma and leave the chamber by pumping. |
+
+**Section 5.4.4, parameter (i) — Etch rate.** The etch rate $R_e$ is a length removed per unit time. The notes give a range of $0.01$–$1\ \mu\mathrm{m/min}$ and list reactive species, such as halogens including chlorine, and temperature as factors.
+
+For fluorine etching of silicon:
+
+$$
+R_e\big(\mathrm{Si}\langle100\rangle\big)
+=2.91\times10^{-12}\,T^{1/2}C_F
+\exp\!\left(-\frac{0.108\,\mathrm{eV}}{k_BT}\right)
+\quad [\text{Å/min}].
+$$
+
+$C_F$ is the fluorine atom concentration in atoms per cubic centimeter, $T$ is absolute temperature, and $k_B$ is the Boltzmann constant. Reference cited in the notes: D. L. Flamm et al., *Journal of Applied Physics* **52**, 3633 (1981).
+
+### 15-5 · Oxide etch rate, selectivity, and anisotropy
+
+For fluorine etching of silicon dioxide:
+
+$$
+R_e(\mathrm{SiO}_2)
+=6.14\times10^{-13}\,T^{1/2}C_F
+\exp\!\left(-\frac{0.163\,\mathrm{eV}}{k_BT}\right)
+\quad [\text{Å/min}].
+$$
+
+**Parameter (ii) — Selectivity.** For two materials $A$ and $B$, etch selectivity is
+
+$$
+S_e=\frac{R_e(A)}{R_e(B)}.
+$$
+
+Examples include substrate versus pattern-mask material and one film layer versus another. The notes also mention aluminum etching more rapidly in a plasma used for $\mathrm{SiO}_2$ etching, with no comparison material or conditions specified.
+
+Plasma composition changes the relative etch rates. The notes give an oxide etch rate about $1.25$ times the polysilicon rate in a $\mathrm{CF_4}$ plasma. Adding $\mathrm{H_2}$ suppresses the polysilicon etch rate. For the cited mixture:
+
+$$
+\frac{R_e(\mathrm{SiO}_2)}{R_e(\mathrm{poly\text{-}Si})}=45.
+$$
+
+The notes cite Flamm et al. for silicon-to-oxide selectivity in fluorine:
+
+$$
+S_{e,F}(\mathrm{Si}/\mathrm{SiO}_2)
+=4.74\exp\!\left(-\frac{0.055\,\mathrm{eV}}{k_BT}\right)
+\approx 0.6 \quad \text{at room temperature}.
+$$
+
+> **Transcription note.** The selectivity expression above follows the handwritten notes. Dividing the two displayed etch-rate expressions gives a positive exponent, so the expressions on pages 15-4 and 15-5 are internally inconsistent as written.
+
+**Parameter (iii) — Anisotropy.** The notes define etch anisotropy as
+
+$$
+A=1-\frac{R_e(\mathrm{horizontal})}{R_e(\mathrm{vertical})}.
+$$
+
+For a truly isotropic etch, the horizontal and vertical rates are equal, so $A=0$.
+
+### 15-6 · Loading, reactors, and substrate heating
+
+**Parameter (iv) — Loading.** As the area being etched increases, the etch rate can decrease because a larger exposed area depletes more etchant.
+
+**Section 5.4.5 — Plasma-etching reactors.** The notes mark this topic for review and point to p. 245.
+
+**Section 5.4.6 — Temperature rise of films during plasma processing.** The notes list the following sources of substrate heating:
+
+- Ion impact
+- Condensation
+- Reaction
+- Excess energy
+
+The textbook section analyzes these sources in the context of deposition.
+
+
 
 
