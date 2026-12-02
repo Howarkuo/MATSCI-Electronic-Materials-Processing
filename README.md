@@ -2425,6 +2425,7 @@ The lecture cites Sections 4.7–4.11, pp. 87–92, and Chapter 8, p. 193 of *Do
 **Alloying** is referenced in Section 4.7, p. 81. An impurity must act electrically as a donor or acceptor and have sufficient solubility in the host for equilibrium doping to be viable. Figure 4.4 (p. 71) shows the solubilities of several impurities in silicon.
 
 <img width="731" height="383" alt="Screenshot 2026-12-02 at 12 54 48 AM" src="https://github.com/user-attachments/assets/503fd08d-a1ab-48d6-b67e-b0d962177e47" />
+
 | Method | What happens in plain words | Why the lecture labels it that way |
 |---|---|---|
 | **Alloying** | The dopant mixes with silicon in a liquid region. As silicon solidifies, some dopant is incorporated into the crystal. | The equilibrium phase diagram tells you how much dopant the solid and liquid can hold at a given temperature when they have time to equilibrate. |
