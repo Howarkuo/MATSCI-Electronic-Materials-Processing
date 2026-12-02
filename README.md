@@ -2239,6 +2239,230 @@ $$\boxed{|\mathcal E|\approx\frac{V}{d}=\frac{500\ \mathrm V}{5.0\ \mathrm{cm}}=
 | $\Phi_A/\Phi_B=Y_AC_A^S/(Y_BC_B^S)$ | Binary-alloy sputtered-flux ratio |
 | $C_A^S/C_B^S=(Y_B/Y_A)(C_A^{\mathrm{bulk}}/C_B^{\mathrm{bulk}})$ | Ideal steady-state surface composition |
 
+# Lecture 13 — Doping and Diffusion
+
+
+## 13-1 · Doping methods and alloying
+
+The lecture cites Sections 4.7–4.11, pp. 87–92, and Chapter 8, p. 193 of *Dopants and Defects in Semiconductors* by McCluskey and Haller. Bulk-crystal-growth doping is referenced separately on p. 70.
+
+**Doping** controls the density and polarity of mobile charge carriers, electrons and holes.
+
+| Method | Classification or coverage in the notes |
+| --- | --- |
+| 1. Alloying | Equilibrium process |
+| 2. Drive-in diffusion from a surface source | Equilibrium process |
+| 3. Ion implantation | Nonequilibrium process |
+| 4. Thin-film epitaxy | Nonequilibrium process, covered earlier |
+| 5. Neutron transmutation doping (NTD) | Outside this lecture’s coverage |
+
+**Alloying** is referenced in Section 4.7, p. 81. An impurity must act electrically as a donor or acceptor and have sufficient solubility in the host for equilibrium doping to be viable. Figure 4.4 (p. 71) shows the solubilities of several impurities in silicon.
+
+<img width="731" height="383" alt="Screenshot 2026-12-02 at 12 54 48 AM" src="https://github.com/user-attachments/assets/503fd08d-a1ab-48d6-b67e-b0d962177e47" />
+
+
+## 13-2 · Impurity solubility and the aluminum–silicon contact
+
+**Solubility sketch.** Temperature $T$ is on the vertical axis, with the melting temperature marked at the top. The horizontal axis is the logarithm of impurity concentration, with labeled concentrations spanning roughly $10^{15}$ to $10^{21}\ \mathrm{cm^{-3}}$. Curves are labeled Au, Cu, Al, and P. The notes give the atomic density of silicon as approximately $5\times10^{22}\ \mathrm{cm^{-3}}$.
+
+**P-type contact by alloying aluminum with silicon.** The cross-section sequence (Fig. 4.15 in the notes) shows aluminum on silicon, a local Al–Si melt, and a regrown p-type silicon region under the contact.
+
+<img width="694" height="433" alt="Screenshot 2026-12-02 at 12 52 50 AM" src="https://github.com/user-attachments/assets/b7d62814-bd8f-490a-9258-e515c77a17b6" />
+
+
+1. Start with an aluminum contact on the silicon surface.
+2. Heat to $700^\circ\mathrm C$, above the Al–Si eutectic temperature of $577^\circ\mathrm C$. A local Al–Si liquid forms.
+3. Cool the liquid. Silicon regrows epitaxially and incorporates aluminum, forming p-type silicon. The notes give the solubility of Al in Si at $700^\circ\mathrm C$ as $9\times10^{18}\ \mathrm{cm^{-3}}$.
+
+The sketch labels these points on the Al–Si phase diagram:
+
+| Point | Label in the sketch |
+| --- | --- |
+| Aluminum end | $660^\circ\mathrm C$ |
+| Eutectic | $577^\circ\mathrm C$, about 11 at.% Si |
+| Si-rich liquidus example | $700^\circ\mathrm C$, 20% Si |
+| Silicon end | $1430^\circ\mathrm C$ as written in the sketch |
+
+## 13-3 · Drive-in diffusion and Fick’s laws
+
+A surface dopant source can be a dopant-containing film or a vapor containing the impurity, such as a volatile dopant oxide. Heating drives dopants into the semiconductor.
+
+Fick’s first law relates flux to the concentration gradient. Fick’s second law gives the time evolution of concentration:
+
+$$
+\mathbf J=-D\nabla C,
+\qquad
+\frac{\partial C}{\partial t}=-\nabla\cdot\mathbf J
+=\nabla\cdot(D\nabla C).
+$$
+
+In one dimension:
+
+$$
+J=-D\frac{\partial C}{\partial x},
+\qquad
+\frac{\partial C}{\partial t}
+=\frac{\partial}{\partial x}\left(D\frac{\partial C}{\partial x}\right).
+$$
+
+For constant diffusivity:
+
+$$
+\frac{\partial C}{\partial t}=D\frac{\partial^2 C}{\partial x^2}.
+$$
+
+The notes give the random-walk diffusivity in Arrhenius form, with $D$ in $\mathrm{cm^2/s}$ when consistent centimeter-second units are used:
+
+$$
+D=D_0\exp\!\left(-\frac{H^M}{k_BT}\right),
+\qquad
+D_0=ga^2\nu_0\exp\!\left(\frac{S^M}{k_B}\right),
+\qquad
+G^M=H^M-TS^M.
+$$
+
+| Symbol | Meaning |
+| --- | --- |
+| $g$ | Geometric factor, approximately 1 in the notes |
+| $a$ | Lattice constant |
+| $\nu_0$ | Attempt frequency, described in the notes by the highest lattice vibrational-mode frequency |
+| $S^M$ | Migration entropy |
+| $H^M$ | Migration enthalpy |
+| $G^M$ | Migration Gibbs free energy |
+| $k_B$ | Boltzmann constant |
+| $T$ | Absolute temperature |
+
+## 13-4 · Constant-source diffusion and other boundary conditions
+
+The sketch places a finite or infinite dopant source at the face of a semiconductor. For an infinite source with a fixed surface concentration, a semi-infinite initially pure crystal, and constant $D$:
+
+$$
+C(x,t)=C_0\operatorname{erfc}\!\left(\frac{x}{\sqrt{4Dt}}\right).
+$$
+
+Here $C_0$ is the surface concentration, $x$ is the depth, and $t$ is time. The complementary error function is
+
+$$
+\operatorname{erfc}(y)=1-\operatorname{erf}(y)
+=1-\frac{2}{\sqrt{\pi}}\int_0^y e^{-z^2}\,dz,
+\qquad
+y=\frac{x}{2\sqrt{Dt}}.
+$$
+
+> **Transcription note.** The handwritten integral shows $2/\pi$. The formula uses the standard prefactor $2/\sqrt{\pi}$, consistent with the tabulated values in the notes.
+
+| Depth $x$ | Argument $y$ | Approximate $C/C_0$ |
+| --- | --- | --- |
+| $\sqrt{Dt}$ | $1/2$ | 0.48 |
+| $\sqrt{4Dt}$ | 1 | 0.16 |
+| $2\sqrt{4Dt}$ | 2 | 0.0047 |
+| $4\sqrt{4Dt}$ | 4 | $1.5\times10^{-8}$ |
+
+Two other cases are diffusion from a finite source into a semi-infinite solid, labeled as a deglazed system, and **outdiffusion**, in which impurities already in the crystal diffuse out of a semi-infinite solid.
+
+## 13-5 · Practical diffusion requirements and dopant sources
+
+1. **Doping homogeneity.** Maintain uniform temperature (the notes indicate $\pm0.5^\circ\mathrm C$) and control the initial dopant distribution.
+2. **Cleanliness.** Use surface preparation and system cleanliness to minimize unintended impurities, especially fast-diffusing ones.
+3. **Crystal defects.** Minimize defects.
+4. **Process control.** Keep the diffusion parameters readily controllable.
+5. **Reproducibility.** Reproduce the required profile from run to run.
+
+Dopants can be supplied in elemental form and are often used as chemical compounds, including oxides. The notes give these reactions for silicon doping:
+
+$$
+\begin{aligned}
+2\mathrm{B_2O_3}+3\mathrm{Si}&\rightleftharpoons4\mathrm B+3\mathrm{SiO_2},\\
+2\mathrm{P_2O_5}+5\mathrm{Si}&\rightleftharpoons4\mathrm P+5\mathrm{SiO_2}.
+\end{aligned}
+$$
+
+The process cycle is **predeposition → deglaze → drive-in**.
+
+## 13-6 · Multistep diffusion and oxide segregation
+
+Multistep diffusion allows control over the surface impurity concentration, typically below the solid solubility limit at the drive-in temperature. It also allows selection of the doping gradient at a p–n junction at a given depth, helps achieve a uniform dopant distribution across the wafer, and can use an oxide to prevent outdiffusion during drive-in.
+
+Immediately after constant-source predeposition, the profile follows an $\operatorname{erfc}$ curve. After deglazing and a prolonged drive-in, the finite-dose profile approaches a Gaussian:
+
+$$
+C(x,t)=\frac{Q}{\sqrt{\pi Dt}}\exp\!\left(-\frac{x^2}{4Dt}\right),
+$$
+
+where $Q$ is the conserved dose per unit area, assuming no net dopant loss at the surface.
+
+> **Transcription note.** The handwritten Gaussian uses $C_0$ in the numerator and labels it a fixed surface concentration. The numerator must be a dose per unit area for $C(x,t)$ to have concentration units. The Gaussian surface concentration falls with time as $Q/\sqrt{\pi Dt}$.
+
+An impurity can favor the oxide or the semiconductor during oxide formation. The notes define the segregation coefficient as
+
+$$
+k=k_0\exp\!\left(-\frac{E}{k_BT}\right)
+=\frac{[\text{impurity}]_{\text{semiconductor}}}{[\text{impurity}]_{\text{oxide}}}.
+$$
+
+The sketch plots concentration $N$ versus depth $x$ from the oxide into the silicon. It shows enrichment or depletion on the silicon side of the interface, with both profiles approaching the bulk value deeper in the wafer.
+
+| Segregation | Behavior on the Si side | Examples listed for Si/oxide |
+| --- | --- | --- |
+| $k>1$ | Interfacial enrichment, or pileup | P, Sb, As, Ga |
+| $k<1$ | Interfacial depletion, or pile-down | B and In. The sketch marks B as slight. |
+
+## 13-7 · Microscopic diffusion mechanisms and self-diffusion
+
+The notes cite p. 204 and distinguish two forms of diffusion:
+
+- **Self-diffusion** is the motion of host atoms, such as Si in Si and Ga or As in GaAs.
+- **Impurity diffusion** is the motion of an impurity through the host.
+
+Native defects can assist both. The interstitial and vacancy contributions to self-diffusion are
+
+$$
+D^{\mathrm{SD}}C_0=f_I D_I C_I^{\mathrm{eq}}+f_V D_V C_V^{\mathrm{eq}}.
+$$
+
+Here $D^{\mathrm{SD}}$ is the self-diffusivity and $C_0$ is the host-atom concentration in this section. $D_I$ and $D_V$ are the interstitial and vacancy diffusivities. $C_I^{\mathrm{eq}}$ and $C_V^{\mathrm{eq}}$ are their equilibrium concentrations. The correlation factors $f_I$ and $f_V$ account for correlations between successive defect jumps.
+
+$$
+\begin{aligned}
+D_I\frac{C_I^{\mathrm{eq}}}{C_0}
+&\propto \exp\!\left(\frac{S_I^M+S_I^f}{k_B}\right)
+\exp\!\left(-\frac{H_I^M+H_I^f}{k_BT}\right),\\[4pt]
+D_V\frac{C_V^{\mathrm{eq}}}{C_0}
+&\propto \exp\!\left(\frac{S_V^M+S_V^f}{k_B}\right)
+\exp\!\left(-\frac{H_V^M+H_V^f}{k_BT}\right).
+\end{aligned}
+$$
+
+The contributions contain both migration terms (superscript $M$) and defect formation terms (superscript $f$).
+
+## 13-8 · Direct and indirect impurity diffusion
+
+Direct diffusion does not require native defects. The notes give fast interstitial diffusion of $\mathrm{Li}^+$ in silicon and germanium as an example.
+
+Indirect mechanisms involve native defects. Let $A_s$ be a substitutional impurity, $A_I$ an interstitial impurity, $V$ a vacancy, and $I$ a host self-interstitial. Primes denote different lattice sites.
+
+| Mechanism | Reaction sequence and physical meaning | Examples and figure |
+| --- | --- | --- |
+| **Vacancy** | $A_s+V\rightleftharpoons A_sV$, then $A_sV\rightleftharpoons A_s'+V'$. The substitutional impurity forms a complex with a vacancy. The complex dissociates with the impurity and vacancy at different sites. | Sb and As in Si. Fig. 8.10, p. 205. |
+| **Dissociative** | $A_s\rightleftharpoons A_I+V$, then $A_I+V'\rightleftharpoons A_s'$. The impurity leaves its site, migrates as an interstitial, and occupies a vacancy elsewhere. | Cu and Au in Si. Fig. 8.11, p. 206. |
+| **Kick-out** | $A_s+I\rightarrow A_I$, then $A_I\rightleftharpoons A_s'+I$. A host self-interstitial displaces the impurity, which migrates and can return to a substitutional site elsewhere. | P, B, and As in Si as listed in the notes. Fig. 8.12, p. 206. |
+
+## 13-9 · Emitter push and quantum-well intermixing
+
+Vacancy and self-interstitial populations affect diffusion. The notes give these examples:
+
+| Effect or process | Description in the notes |
+| --- | --- |
+| **Emitter push** | Boron diffuses through a phosphorus profile. The lecture calls this an **interstitial wind** and points to **Fig. 8.18**. |
+| Silicon oxidation | Generates interstitials. |
+| Silicon nitridation | Generates vacancies. |
+| Ion-implantation defects | Generate interstitials. |
+
+**Assignment 5, Q1(b).** This is the lecture page that explicitly covers emitter push. The phosphorus diffusion front supplies excess silicon self-interstitials. Their flux enhances interstitial-mediated boron diffusion, extending the boron profile deeper into silicon.
+
+**Quantum-well intermixing** is referenced in Section 8.8, p. 214. In AlGaAs/GaAs, Zn diffuses by a kick-out mechanism in the Ga sublattice, generating Ga and Al interstitials. This can lead to disordering. The notes also report quantum-well intermixing in Mg-doped InGaN/GaN.
+
+
 #  Lecture 14–15 Notes
 
 # Ion implantation, annealing, lithography, and plasma etching
