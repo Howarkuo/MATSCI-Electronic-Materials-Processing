@@ -2127,6 +2127,150 @@ The deposition rate at 800 K is approximately 7.94 times higher.
 
 (c) At high temperatures, the process transitions from surface-reaction-controlled to diffusion-controlled growth. Reactant mass transport becomes the bottleneck, so further heating has a smaller effect on deposition rate.
 
+# MSE 123 Lecture 12 — Growth Modes in Heteroepitaxy
+
+**Reading listed in the notes** — Chapter 7, p. 378
+
+## 1. Three growth modes
+
+| Growth mode | Name | What forms on the substrate |
+| --- | --- | --- |
+| Layer-by-layer growth | Frank–van der Merwe (F–vdM) | The deposit wets the substrate and grows in successive layers. |
+| Island growth | Volmer–Weber | Three-dimensional islands form directly on the substrate. |
+| Layer-then-island growth | Stranski–Krastanov | One or more wetting layers form first, followed by three-dimensional islands. In a mismatched film, accumulated strain energy can favor island formation after the initial layers. |
+
+The lecture uses heterogeneous nucleation on a substrate to connect the energy of a newly deposited nucleus to wetting and island formation.
+
+## 2. Free energy of a nucleus on a substrate
+
+The sketch shows a **spherical-cap film nucleus** ($f$) on a flat substrate ($s$) in contact with vapor ($v$). The radius $r$ is the radius of the sphere defining the cap. The contact angle $\theta$ is measured through the film where the three phases meet. At that contact line, $\gamma_{sv}$ points along the exposed substrate, $\gamma_{fs}$ points along the covered substrate, and $\gamma_{fv}$ is tangent to the cap.
+
+| Symbol | Meaning |
+| --- | --- |
+| $\gamma_{fv}$ | Film–vapor surface energy per unit area |
+| $\gamma_{fs}$ | Film–substrate interfacial energy per unit area |
+| $\gamma_{sv}$ | Substrate–vapor surface energy per unit area |
+| $\Delta G_v$ | Free-energy change per unit volume for forming the film from vapor |
+| $a_1r^2$ | Curved film–vapor surface area |
+| $a_2r^2$ | Film–substrate contact area, equal to the substrate–vapor area removed |
+| $a_3r^3$ | Spherical-cap volume |
+
+The free-energy change for forming the cap is
+
+$$
+\Delta G(r)
+=\underbrace{a_3r^3\Delta G_v}_{\text{volume}}
++\underbrace{a_1r^2\gamma_{fv}
++a_2r^2\gamma_{fs}-a_2r^2\gamma_{sv}}_{\text{surface and interface}}.
+$$
+
+The substrate–vapor term is subtracted because the cap covers part of the previously exposed substrate. The geometric factors are
+
+$$
+\begin{aligned}
+a_1 &= 2\pi(1-\cos\theta),\\
+a_2 &= \pi\sin^2\theta,\\
+a_3 &= \frac{\pi}{3}(2-3\cos\theta+\cos^3\theta).
+\end{aligned}
+$$
+
+In the lecture, the bulk driving force is written in terms of the vapor supersaturation ratio.
+
+$$
+\Delta G_v=-\frac{k_{\mathrm B}T}{\Omega}
+\ln\!\left(\frac{P_{\mathrm{ss}}}{P_{\mathrm{vap}}}\right).
+$$
+
+Here $k_{\mathrm B}$ is Boltzmann’s constant, $T$ is absolute temperature, $\Omega$ is atomic volume, $P_{\mathrm{ss}}$ is the vapor pressure under supersaturated deposition conditions, and $P_{\mathrm{vap}}$ is the equilibrium vapor pressure of the depositing material. When $P_{\mathrm{ss}}>P_{\mathrm{vap}}$, $\Delta G_v<0$ and the volume term favors growth.
+
+## 3. Critical radius and nucleation barrier
+
+At fixed $\theta$, define the net surface and interface term per $r^2$ as
+
+$$
+B=a_1\gamma_{fv}+a_2\gamma_{fs}-a_2\gamma_{sv}.
+$$
+
+For a finite cap under supersaturation, the positive $r^2$ term dominates at small $r$, and the negative $r^3$ term dominates at large $r$. The maximum of $\Delta G(r)$ is the nucleation barrier. Setting the derivative to zero gives
+
+$$
+\frac{d\Delta G}{dr}=3a_3\Delta G_vr^2+2Br=0.
+$$
+
+The nonzero root and its corresponding free energy are
+
+$$
+\begin{aligned}
+r^*
+&=-\frac{2B}{3a_3\Delta G_v}
+=-\frac{2(a_1\gamma_{fv}+a_2\gamma_{fs}-a_2\gamma_{sv})}
+{3a_3\Delta G_v},\\
+\Delta G^*
+&=\Delta G(r^*)=\frac{B(r^*)^2}{3}
+=\frac{4B^3}{27a_3^2(\Delta G_v)^2}.
+\end{aligned}
+$$
+
+Shrinking lowers the free energy for a nucleus smaller than $r^*$. Growth lowers the free energy once the nucleus exceeds $r^*$.
+
+### Contact angle and the barrier reduction
+
+Balancing the horizontal components of the surface and interfacial tensions gives Young’s equation.
+
+$$
+\gamma_{sv}=\gamma_{fs}+\gamma_{fv}\cos\theta,
+\qquad
+\cos\theta=\frac{\gamma_{sv}-\gamma_{fs}}{\gamma_{fv}}.
+$$
+
+Substituting into $B$ gives $B=\gamma_{fv}(a_1-a_2\cos\theta)=3a_3\gamma_{fv}$. For a finite spherical cap this simplifies the radius and barrier to
+
+$$
+\begin{aligned}
+r^* &= -\frac{2\gamma_{fv}}{\Delta G_v},\\
+\Delta G^*
+&=\underbrace{\frac{16\pi\gamma_{fv}^{\,3}}{3(\Delta G_v)^2}}_{\Delta G^*_{\mathrm{homo}}}
+\underbrace{\frac{2-3\cos\theta+\cos^3\theta}{4}}_{f(\theta)}.
+\end{aligned}
+$$
+
+The first factor is the homogeneous nucleation barrier for a full sphere. The shape factor $f(\theta)$ accounts for the spherical-cap geometry and the replacement of exposed substrate area. In this model, decreasing $\theta$ reduces the barrier while the critical radius of curvature stays the same for finite caps.
+
+## 4. Wetting limits
+
+Let $D=\gamma_{sv}-\gamma_{fs}$.
+
+| Interfacial energy condition | Contact-angle behavior | Nucleation or wetting outcome |
+| --- | --- | --- |
+| $-\gamma_{fv}<D<\gamma_{fv}$ | $0<\theta<180^\circ$ | Partial wetting. Finite-cap islands can nucleate with $0<f(\theta)<1$. |
+| $D=\gamma_{fv}$ | $\theta=0^\circ$ | Complete-wetting limit. The cap model gives $f(0)=0$ and $\Delta G^*=0$. The deposit spreads over the substrate, described in the notes as “one giant island.” |
+| $D>\gamma_{fv}$ | The ratio in Young’s equation exceeds $1$. | Complete wetting. Spreading lowers the surface and interfacial energy, so a finite-angle island gives way to a wetting layer. |
+| $D=-\gamma_{fv}$ | $\theta=180^\circ$ | Nonwetting limit. The cap tends to a full sphere, $f(180^\circ)=1$, and $\Delta G^*=\Delta G^*_{\mathrm{homo}}$. |
+
+**Notation correction on page 12-2.** The handwritten island-growth inequality appears to use $\gamma_{sv}-\gamma_{fv}$ on the left. The table uses $\gamma_{sv}-\gamma_{fs}$, which follows from the contact-angle equation written immediately above it, together with the full cosine range.
+
+## 5. Effects of deposition rate and temperature
+
+Under the lecture’s quasi-equilibrium approximation, the pressure ratio can be estimated by the ratio of the deposition rate $\dot R$ to the evaporation rate $\dot R_{\mathrm{evap}}$ of the depositing material.
+
+$$
+\Delta G_v
+=-\frac{k_{\mathrm B}T}{\Omega}
+\ln\!\left(\frac{P_{\mathrm{ss}}}{P_{\mathrm{vap}}}\right)
+\approx-\frac{k_{\mathrm B}T}{\Omega}
+\ln\!\left(\frac{\dot R}{\dot R_{\mathrm{evap}}}\right).
+$$
+
+Atoms arrive by deposition and leave by evaporation. In this model, $\dot R>\dot R_{\mathrm{evap}}$ gives $\Delta G_v<0$ and a bulk driving force for growth.
+
+| Change | Lecture prediction | Physical interpretation |
+| --- | --- | --- |
+| Increase $\dot R$ at fixed $T$ | $\left(\partial\Delta G^*/\partial\dot R\right)_T<0$ | Greater supersaturation increases $\lvert\Delta G_v\rvert$, lowering the barrier and favoring more nuclei. |
+| Increase $T$ at fixed $\dot R$ | $\left(\partial\Delta G^*/\partial T\right)_{\dot R}>0$ | In the regime described by the lecture, faster evaporation reduces the net driving force, raising the barrier and favoring fewer nuclei. |
+
+The temperature trend depends on how strongly the evaporation rate rises with temperature. The explicit factor $T$ in $\Delta G_v$ also affects the driving force.
+
+
 ---
 ## 5. Sputtering and Plasma Processing (PVD)
 
