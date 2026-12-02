@@ -2139,6 +2139,9 @@ The deposition rate at 800 K is approximately 7.94 times higher.
 
 **Reading listed in the notes** — Chapter 7, p. 378
 
+<img width="562" height="642" alt="Screenshot 2026-12-02 at 1 12 14 PM" src="https://github.com/user-attachments/assets/893bcddd-4d08-4e2b-8a01-1443b1c2710c" />
+
+
 ## 1. Three growth modes
 
 | Growth mode | Name | What forms on the substrate |
