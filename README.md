@@ -124,6 +124,9 @@ Find one scientific article in a peer-reviewed journal that discusses the layere
 ### 1: Derive Mean molecular gas kinetic energy with molecular collision from Bolzman probability distribution of Velocity to Ideal gas equation
 Two form of Ideal gas density, 1 use **number density of gas molecule** n per **avogadro number**, one use number of moles / amount of gas molecules
 
+<img width="586" height="766" alt="Screenshot 2026-12-02 at 11 22 41 AM" src="https://github.com/user-attachments/assets/110ef736-36d4-4fc5-a3ae-614a5527a5bb" />
+
+
 ### 2: Create Vacuum Chamber system by cryopump with aperture and Mechanical Pump by pressure difference for Pulsed Laser Deposition
 <img width="591" height="599" alt="Screenshot 2026-12-02 at 11 08 15 AM" src="https://github.com/user-attachments/assets/5a5d73f8-357c-4f73-bc9f-449eaf586bb4" />
 
@@ -719,6 +722,9 @@ A **PN homojunction** is formed by adjoining p-type and n-type regions of the sa
 $$
 \boxed{\text{Doping contrast}\rightarrow\text{Carrier diffusion}\rightarrow\text{Exposed dopant ions}\rightarrow\text{Space-charge field}\rightarrow\text{Built-in potential and band bending}}
 $$
+
+<img width="573" height="609" alt="Screenshot 2026-12-02 at 11 21 59 AM" src="https://github.com/user-attachments/assets/d96e4f83-6457-4130-ba5a-0024debb417b" />
+
 
 > **Assumptions unless noted:** one-dimensional abrupt silicon PN junction, thermal equilibrium, nondegenerate statistics, fully ionized dopants, uniform doping outside the junction, and depletion approximation for electrostatics. Use $q>0$ for the **magnitude** of elementary charge, $k_B$ for Boltzmann's constant, and $\mathcal E$ for electric field.
 
@@ -2309,6 +2315,9 @@ $$
 
 Maximum transfer occurs for $M_i=M_t$. This is a collision limit, **not** a complete sputter-yield or threshold-energy model.
 
+<img width="579" height="585" alt="Screenshot 2026-12-02 at 11 19 59 AM" src="https://github.com/user-attachments/assets/09acad56-65de-4636-8762-ad8377c00de8" />
+
+
 ### 5.3 Pressure, mean free path, and deposition
 
 For an ideal hard-sphere gas,
@@ -2350,6 +2359,12 @@ This **ideal steady-state** result does not guarantee that the deposited film ha
 | **DC** | Constant target bias | Conducting targets; insulating surfaces can charge up |
 | **RF** | Oscillating excitation and time-averaged sheath | Enables insulating targets |
 | **Magnetron** | Magnetic confinement increases electron residence near target | Higher ionization efficiency; characteristic erosion racetrack; may be DC or RF |
+
+<img width="538" height="273" alt="Screenshot 2026-12-02 at 11 19 00 AM" src="https://github.com/user-attachments/assets/484cbd4d-75cc-439b-bc6d-f961d34a0ba4" />
+
+<img width="520" height="339" alt="Screenshot 2026-12-02 at 11 25 00 AM" src="https://github.com/user-attachments/assets/769270a4-5f10-4f06-9719-b04591f3c789" />
+<img width="564" height="569" alt="Screenshot 2026-12-02 at 11 24 41 AM" src="https://github.com/user-attachments/assets/9c8fad54-38fe-4fb2-a22c-9a7d90273792" />
+<img width="513" height="427" alt="Screenshot 2026-12-02 at 11 24 25 AM" src="https://github.com/user-attachments/assets/d987e6c9-d7d0-4349-ac3d-f5a5a1f42dbe" />
 
 ### 5.6 Homework 4, Q2 — Sputtering and Paschen's law (3 pts.)
 
@@ -2723,6 +2738,8 @@ $$
 - Thermal annealing is used to heal the crystal.
 
 ## Lecture 15 — Plasma etching
+<img width="556" height="537" alt="Screenshot 2026-12-02 at 11 25 38 AM" src="https://github.com/user-attachments/assets/b26a362d-4555-428e-a713-4d66b510e755" />
+
 
 ### 15-1 · Pattern transfer | November 2, 2026
 
@@ -2747,6 +2764,9 @@ Plasma etching removes material through physical and chemical processes. The fir
 | **2. Chemical etching** | Gas-phase species react with surface atoms and form volatile products. The plasma generates reactive species, such as fluorine atoms from $\mathrm{F_2}$, $\mathrm{NF_3}$, or $\mathrm{CF_4}$. The reaction depends on the target’s bonding environment and can remove atoms both horizontally and vertically, giving isotropic etching. |
 | **3. Accelerated ion-assisted etching** | Increasing the surface-normal component of ion energy generates surface defects and makes the surface more reactive. |
 | **4. Inhibitor ion-enhanced chemistry** | Inhibiting species interact with the surface and protect the sidewalls during ion-assisted etching, producing an anisotropic profile. |
+<img width="878" height="616" alt="Screenshot 2026-12-02 at 11 34 54 AM" src="https://github.com/user-attachments/assets/332d38d0-f10c-4a28-b9f5-f317354e4f41" />
+<img width="799" height="530" alt="Screenshot 2026-12-02 at 11 34 46 AM" src="https://github.com/user-attachments/assets/b78bb02f-8784-419d-bdd2-fd41b4e8104a" />
+
 
 ### 15-3 · Reactive-ion etching and chlorine chemistry
 
@@ -2852,6 +2872,161 @@ For a truly isotropic etch, the horizontal and vertical rates are equal, so $A=0
 - Excess energy
 
 The textbook section analyzes these sources in the context of deposition.
+
+# MSE 123 Assignment 5 | 
+
+Based on the five problems and answer key in *Sample MSE_123_Assignment_5.pdf*.
+
+## 1. Dopant diffusion in silicon
+
+### (a) Find the depth where the dopant concentration reaches $1.0\times10^{17}\ \mathrm{cm^{-3}}$
+
+1. Divide the target concentration by the constant surface concentration.
+
+   $$
+   \frac{C}{C_s}=\frac{1.0\times10^{17}}{1.0\times10^{20}}=1.0\times10^{-3}.
+   $$
+
+   The target concentration is one-thousandth of the surface concentration.
+
+2. Match this ratio to the complementary error function. The problem gives $\operatorname{erfc}(2.3)\approx1.1\times10^{-3}$, so the dimensionless depth is approximately
+
+   $$
+   \frac{x}{2\sqrt{Dt}}\approx2.3.
+   $$
+
+3. Convert $30\ \mathrm{min}$ to $1{,}800\ \mathrm{s}$, then solve for $x$.
+
+   $$
+   \begin{aligned}
+   \sqrt{Dt}
+   &=\sqrt{(2.0\times10^{-14}\ \mathrm{cm^2/s})(1{,}800\ \mathrm{s})}
+   =6.0\times10^{-6}\ \mathrm{cm},\\
+   x&\approx 2(2.3)(6.0\times10^{-6}\ \mathrm{cm})
+   =2.76\times10^{-5}\ \mathrm{cm}
+   \approx\boxed{0.28\ \mu\mathrm{m}}.
+   \end{aligned}
+   $$
+
+   The factor $\sqrt{Dt}$ has units of length. At the same concentration ratio, quadrupling the diffusion time doubles the depth if $D$ is constant.
+
+### (b) Explain emitter push
+
+1. The high-concentration phosphorus diffusion front generates excess **silicon self-interstitials**, which are silicon atoms occupying positions between regular lattice sites.
+2. These interstitials diffuse ahead of the phosphorus front. Their flux is the **interstitial wind**.
+3. The excess interstitials increase the population of mobile boron–interstitial pairs. Boron can then diffuse faster, extending its profile deeper into the wafer. This effect is **emitter push**.
+
+## 2. Annealing an implanted silicon wafer
+
+### (a) Compare furnace annealing and rapid thermal annealing
+
+Dopant spreading depends on the cumulative diffusivity over the thermal cycle. For diffusion governed by a spatially uniform diffusivity, the characteristic spreading distance scales as
+
+$$
+L_{\mathrm{diff}}\sim\sqrt{\int D[T(t)]\,dt}.
+$$
+
+A furnace anneal spends longer at elevated temperature and can accumulate more diffusion even at a lower peak temperature. Rapid thermal annealing (RTA) heats and cools the wafer quickly and holds it at peak temperature for a short time. Compare the entire time–temperature history to judge which cycle spreads the dopant more.
+
+### (b) Choose an anneal for a shallow profile
+
+Choose **RTA**. A short, high-temperature dwell can repair implantation damage and move dopant atoms onto electrically active lattice sites while limiting diffusion. If the dwell is too short or the temperature too low, some damage may remain or too little dopant may activate. A shallow boron profile by itself gives no measure of electrical activation.
+
+### (c) Explain transient enhanced diffusion (TED) and distinguish it from emitter push
+
+1. Implantation displaces silicon atoms. Some excess self-interstitials become stored in defect clusters or loops.
+2. Early in the anneal, these defects release interstitials. Boron diffusion temporarily speeds up because more mobile boron–interstitial pairs can form.
+3. Compare matched boron implants annealed with and without a phosphorus diffusion front. Use **secondary ion mass spectrometry (SIMS)** to measure the boron depth profiles before annealing and after matched anneal durations. An early burst of spreading in the phosphorus-free sample supports TED. Additional spreading in the sample with the phosphorus front supports emitter push.
+
+The two mechanisms can coexist. The controlled comparison distinguishes their interstitial sources.
+
+## 3. Lithography and wet etching
+
+### (a) Explain why EUV improves resolution
+
+The minimum printable feature size $d_{\min}$ scales approximately as
+
+$$
+d_{\min}\approx k_1\frac{\lambda}{\mathrm{NA}},
+$$
+
+where $k_1$ is the process factor, $\lambda$ is the exposure wavelength, and $\mathrm{NA}$ is the numerical aperture. With $k_1$ and $\mathrm{NA}$ fixed, shortening the wavelength reduces the minimum printable feature size.
+
+### (b) Identify the photoresist
+
+It is **positive photoresist**. The mask blocks light in some regions, and resist remains in those regions after development. Where light reaches the resist, exposure increases its solubility in the developer, so those regions wash away and expose the underlying oxide.
+
+### (c) Compare HF and KOH for equal etch times
+
+| Etchant | Effect on exposed $\mathrm{SiO_2}$ | Effect at the resist edge or in exposed silicon |
+| --- | --- | --- |
+| **HF** | Removes the oxide approximately isotropically. | The oxide recess extends downward and sideways beneath the resist, creating **lateral undercut**. |
+| **KOH** | Removes oxide much more slowly under typical silicon-etch conditions. | Expect less oxide removal and less oxide undercut in the same time. If silicon is exposed, KOH can form **crystallographic facets** because different silicon planes etch at different rates. |
+
+For a sketch, draw the HF oxide opening extending beneath the resist edges. Draw the KOH oxide opening with less recession. If KOH reaches the silicon, draw any facets **in the silicon below the oxide**.
+
+## 4. Boron ion implantation
+
+### (a) Calculate the peak concentration
+
+The Gaussian reaches its maximum at the projected range, $x=R_p=70\ \mathrm{nm}$. There, $x-R_p=0$, so the exponential equals $1$.
+
+Convert the standard deviation before calculating concentration.
+
+$$
+\sigma=20\ \mathrm{nm}=2.0\times10^{-6}\ \mathrm{cm}.
+$$
+
+Then divide the implant dose $Q$ by the Gaussian normalization factor.
+
+$$
+C_{\max}
+=\frac{Q}{\sqrt{2\pi}\,\sigma}
+=\frac{2.0\times10^{15}\ \mathrm{cm^{-2}}}
+       {\sqrt{2\pi}(2.0\times10^{-6}\ \mathrm{cm})}
+\approx\boxed{4.0\times10^{20}\ \mathrm{cm^{-3}}}.
+$$
+
+The dose is the number of implanted ions per unit **area**. Dividing by the length in the denominator gives concentration per unit **volume**.
+
+### (b) Find the concentrations at 50 nm and 90 nm
+
+1. At 50 nm, $x-R_p=-20\ \mathrm{nm}=-\sigma$.
+2. At 90 nm, $x-R_p=+20\ \mathrm{nm}=+\sigma$.
+3. The exponent squares the offset, so both depths give $-\sigma^2/(2\sigma^2)=-1/2$.
+
+   $$
+   C(50\ \mathrm{nm})=C(90\ \mathrm{nm})
+   =C_{\max}e^{-1/2}
+   \approx (3.99\times10^{20}\ \mathrm{cm^{-3}})(0.6065)
+   \approx\boxed{2.4\times10^{20}\ \mathrm{cm^{-3}}}.
+   $$
+
+### (c) Explain one departure from the Gaussian
+
+**Ion channeling** can give the measured profile a deeper tail. Some incoming boron ions travel along open directions in the silicon crystal, undergo fewer large-angle collisions, and penetrate deeper than the symmetric Gaussian predicts.
+
+## 5. Plasma etching
+
+### (a) Identify the three etching mechanisms
+
+| Case | Mechanism | What removes the material? |
+| --- | --- | --- |
+| (i) Energetic ions eject atoms | **Physical sputter etching** | Incoming ions transfer momentum to surface atoms and eject them. |
+| (ii) Fluorine radicals form volatile products | **Chemical plasma etching** | Radicals react with exposed material. They can reach surfaces from many directions, so lateral etching can occur. |
+| (iii) Ions assist removal at the bottom while an inhibitor coats the walls | **Ion-enhanced etching with sidewall inhibition** | Ion bombardment enables removal at the bottom, while the inhibitor suppresses the reaction along the sidewalls. |
+
+### (b) Transfer a $0.5\ \mu\mathrm{m}$ opening into silicon with nearly vertical walls
+
+Use **low-pressure reactive-ion etching with sidewall passivation**.
+
+1. **Directional ions** travel predominantly toward the wafer and clear the inhibitor from the bottom of the opening.
+2. **Reactive species** reach the exposed silicon and form volatile products that leave the surface.
+3. **Sidewall passivation** persists because the walls receive much less direct ion bombardment. The bottom keeps etching while lateral removal is suppressed, giving nearly vertical walls.
+
+### (c) Make the etch more isotropic and explain one consequence of excessive ion energy
+
+Reduce sidewall passivation. Reactive species can then remove more silicon laterally, increasing the undercut and making the etch more isotropic. Excessive ion energy can also **erode the photoresist mask**. If its edges recede during the etch, the transferred opening can become wider than intended.
 
 
 
