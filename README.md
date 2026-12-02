@@ -2447,6 +2447,11 @@ Indirect mechanisms involve native defects. Let $A_s$ be a substitutional impuri
 | **Dissociative** | $A_s\rightleftharpoons A_I+V$, then $A_I+V'\rightleftharpoons A_s'$. The impurity leaves its site, migrates as an interstitial, and occupies a vacancy elsewhere. | Cu and Au in Si. Fig. 8.11, p. 206. |
 | **Kick-out** | $A_s+I\rightarrow A_I$, then $A_I\rightleftharpoons A_s'+I$. A host self-interstitial displaces the impurity, which migrates and can return to a substitutional site elsewhere. | P, B, and As in Si as listed in the notes. Fig. 8.12, p. 206. |
 
+
+<img width="704" height="611" alt="Screenshot 2026-12-02 at 1 08 49 AM" src="https://github.com/user-attachments/assets/9d89565f-b402-4522-99ed-c076d6611ca8" />
+<img width="699" height="236" alt="Screenshot 2026-12-02 at 1 09 01 AM" src="https://github.com/user-attachments/assets/9ebf8afd-7562-43f2-b46b-b220ec51608a" />
+
+
 ## 13-9 · Emitter push and quantum-well intermixing
 
 Vacancy and self-interstitial populations affect diffusion. The notes give these examples:
@@ -2457,6 +2462,9 @@ Vacancy and self-interstitial populations affect diffusion. The notes give these
 | Silicon oxidation | Generates interstitials. |
 | Silicon nitridation | Generates vacancies. |
 | Ion-implantation defects | Generate interstitials. |
+
+<img width="724" height="590" alt="Screenshot 2026-12-02 at 1 08 01 AM" src="https://github.com/user-attachments/assets/ecab2e18-e02d-41b3-acea-7decb55fd677" />
+
 
 **Assignment 5, Q1(b).** This is the lecture page that explicitly covers emitter push. The phosphorus diffusion front supplies excess silicon self-interstitials. Their flux enhances interstitial-mediated boron diffusion, extending the boron profile deeper into silicon.
 
