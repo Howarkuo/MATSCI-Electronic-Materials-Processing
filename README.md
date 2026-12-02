@@ -2514,8 +2514,7 @@ An ion entering a substrate loses energy through collisions with the electron cl
 
 $$
 \frac{dE}{ds}
-=
-\underbrace{\left(\frac{dE}{ds}\right)_n}_{\text{nuclear stopping}}
+=\underbrace{\left(\frac{dE}{ds}\right)_n}_{\text{nuclear stopping}}
 +
 \underbrace{\left(\frac{dE}{ds}\right)_{e^-}}_{\text{electronic stopping}}.
 $$
