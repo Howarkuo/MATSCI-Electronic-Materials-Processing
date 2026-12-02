@@ -2343,7 +2343,7 @@ $$
 Here $C_0$ is the surface concentration, $x$ is the depth, and $t$ is time. The complementary error function is
 
 $$
-\mathrm{erfc}(y)=1-\operatorname{erf}(y)
+\mathrm{erfc}(y)=1-\mathrm{erf}(y)
 =1-\frac{2}{\sqrt{\pi}}\int_0^y e^{-z^2}\,dz,
 \qquad
 y=\frac{x}{2\sqrt{Dt}}.
@@ -2383,7 +2383,7 @@ The process cycle is **predeposition → deglaze → drive-in**.
 
 Multistep diffusion allows control over the surface impurity concentration, typically below the solid solubility limit at the drive-in temperature. It also allows selection of the doping gradient at a p–n junction at a given depth, helps achieve a uniform dopant distribution across the wafer, and can use an oxide to prevent outdiffusion during drive-in.
 
-Immediately after constant-source predeposition, the profile follows an $\operatorname{erfc}$ curve. After deglazing and a prolonged drive-in, the finite-dose profile approaches a Gaussian:
+Immediately after constant-source predeposition, the profile follows an $\mathrm{erfc}$ curve. After deglazing and a prolonged drive-in, the finite-dose profile approaches a Gaussian:
 
 $$
 C(x,t)=\frac{Q}{\sqrt{\pi Dt}}\exp\!\left(-\frac{x^2}{4Dt}\right),
