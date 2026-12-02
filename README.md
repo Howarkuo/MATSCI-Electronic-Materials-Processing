@@ -125,6 +125,8 @@ Find one scientific article in a peer-reviewed journal that discusses the layere
 Two form of Ideal gas density, 1 use **number density of gas molecule** n per **avogadro number**, one use number of moles / amount of gas molecules
 
 ### 2: Create Vacuum Chamber system by cryopump with aperture and Mechanical Pump by pressure difference for Pulsed Laser Deposition
+<img width="591" height="599" alt="Screenshot 2026-12-02 at 11 08 15 AM" src="https://github.com/user-attachments/assets/5a5d73f8-357c-4f73-bc9f-449eaf586bb4" />
+
 
 ### 3: Deposition Rate 
 
