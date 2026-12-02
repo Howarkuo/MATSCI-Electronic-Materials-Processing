@@ -1936,6 +1936,8 @@ These are related concepts, but each answers a different physical question.
 - Coherent heteroepitaxy constrains the film's **in-plane** lattice parameter to match the substrate; out-of-plane spacing may change through the Poisson effect.
 
 ### 4.2 Lattice mismatch and mechanical strain
+<img width="2479" height="1140" alt="image" src="https://github.com/user-attachments/assets/920f7b1d-c1ce-4636-8dd0-e7f8820fcba8" />
+
 
 Using the **symmetric lattice-mismatch convention** from the lecture:
 
