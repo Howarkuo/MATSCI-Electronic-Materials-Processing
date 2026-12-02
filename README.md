@@ -1937,6 +1937,7 @@ These are related concepts, but each answers a different physical question.
 
 ### 4.2 Lattice mismatch and mechanical strain
 <img width="2479" height="1140" alt="image" src="https://github.com/user-attachments/assets/920f7b1d-c1ce-4636-8dd0-e7f8820fcba8" />
+<img width="1166" height="651" alt="image" src="https://github.com/user-attachments/assets/dcbb1d60-26b8-4c7f-9904-05921b6ea42f" />
 
 
 Using the **symmetric lattice-mismatch convention** from the lecture:
@@ -2248,6 +2249,8 @@ $$
 The first factor is the homogeneous nucleation barrier for a full sphere. The shape factor $f(\theta)$ accounts for the spherical-cap geometry and the replacement of exposed substrate area. In this model, decreasing $\theta$ reduces the barrier while the critical radius of curvature stays the same for finite caps.
 
 ## 4. Wetting limits
+<img width="1194" height="651" alt="image" src="https://github.com/user-attachments/assets/50c127c7-5d9e-4a03-b479-cc2f7966942f" />
+
 
 Let $D=\gamma_{sv}-\gamma_{fs}$.
 
