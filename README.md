@@ -2250,6 +2250,8 @@ This transcription follows all ten pages of *Lecture 14-15 notes MSE 123 F26 10-
 ### 14-1 · Ion implantation | October 21, 2026
 
 Textbook references in the notes: Section 4.9, p. 85, and basic concepts on p. 89.
+<img width="715" height="358" alt="Screenshot 2026-12-02 at 12 43 55 AM" src="https://github.com/user-attachments/assets/bf01af76-cdc8-444b-9abf-a946880a4c27" />
+
 
 - Ion implantation is a nonequilibrium process for introducing dopants into a semiconductor host.
 - Ions are accelerated to high energies and stopped by interactions with the host.
@@ -2349,7 +2351,9 @@ $$
 
 Reference in the notes: Ohring, Section 5.4, p. 233 and Fig. 5-13.
 
+
 Deposition and layer modification establish the film stack. Patterning and etching define features with specified lateral dimensions. The notes outline four steps.
+<img width="698" height="435" alt="Screenshot 2026-12-02 at 12 45 05 AM" src="https://github.com/user-attachments/assets/bec7c3a2-b4f8-4c00-a4a9-2adcd81f3273" />
 
 1. **Mask generation.** A patterned chromium (Cr) or iron oxide (written FeO) film on quartz is one example. An electron beam can write the pattern. The notes identify ASML as a leader in extreme ultraviolet (EUV) systems and describe molybdenum/silicon (Mo/Si) multilayer mirror optics that direct the beam onto an EUV photomask.
 2. **Printing.** The pattern image is transferred to a layer of photoresist. In the positive-resist example, light breaks down exposed resist and makes it soluble. In the negative-resist example, light polymerizes exposed resist and makes it insoluble.
