@@ -2883,32 +2883,32 @@ Based on the five problems and answer key in *Sample MSE_123_Assignment_5.pdf*.
 
 1. Divide the target concentration by the constant surface concentration.
 
-   $$
-   \frac{C}{C_s}=\frac{1.0\times10^{17}}{1.0\times10^{20}}=1.0\times10^{-3}.
-   $$
+$$
+\frac{C}{C_s}=\frac{1.0\times10^{17}}{1.0\times10^{20}}=1.0\times10^{-3}.
+$$
 
    The target concentration is one-thousandth of the surface concentration.
 
 2. Match this ratio to the complementary error function. The problem gives $\operatorname{erfc}(2.3)\approx1.1\times10^{-3}$, so the dimensionless depth is approximately
 
-   $$
-   \frac{x}{2\sqrt{Dt}}\approx2.3.
-   $$
+$$
+\frac{x}{2\sqrt{Dt}}\approx2.3.
+$$
 
 3. Convert $30\ \mathrm{min}$ to $1{,}800\ \mathrm{s}$, then solve for $x$.
 
-   $$
-   \begin{aligned}
-   \sqrt{Dt}
-   &=\sqrt{(2.0\times10^{-14}\ \mathrm{cm^2/s})(1{,}800\ \mathrm{s})}
-   =6.0\times10^{-6}\ \mathrm{cm},\\
-   x&\approx 2(2.3)(6.0\times10^{-6}\ \mathrm{cm})
-   =2.76\times10^{-5}\ \mathrm{cm}
-   \approx\boxed{0.28\ \mu\mathrm{m}}.
-   \end{aligned}
-   $$
+$$
+\begin{aligned}
+\sqrt{Dt}
+&=\sqrt{(2.0\times10^{-14}\ \mathrm{cm^2/s})(1{,}800\ \mathrm{s})}
+=6.0\times10^{-6}\ \mathrm{cm},\\
+x&\approx 2(2.3)(6.0\times10^{-6}\ \mathrm{cm})
+=2.76\times10^{-5}\ \mathrm{cm}
+\approx\boxed{0.28\ \mu\mathrm{m}}.
+\end{aligned}
+$$
 
-   The factor $\sqrt{Dt}$ has units of length. At the same concentration ratio, quadrupling the diffusion time doubles the depth if $D$ is constant.
+The factor $\sqrt{Dt}$ has units of length. At the same concentration ratio, quadrupling the diffusion time doubles the depth if $D$ is constant.
 
 ### (b) Explain emitter push
 
@@ -2995,12 +2995,12 @@ The dose is the number of implanted ions per unit **area**. Dividing by the leng
 2. At 90 nm, $x-R_p=+20\ \mathrm{nm}=+\sigma$.
 3. The exponent squares the offset, so both depths give $-\sigma^2/(2\sigma^2)=-1/2$.
 
-   $$
-   C(50\ \mathrm{nm})=C(90\ \mathrm{nm})
-   =C_{\max}e^{-1/2}
-   \approx (3.99\times10^{20}\ \mathrm{cm^{-3}})(0.6065)
-   \approx\boxed{2.4\times10^{20}\ \mathrm{cm^{-3}}}.
-   $$
+$$
+C(50\ \mathrm{nm})=C(90\ \mathrm{nm})
+=C_{\max}e^{-1/2}
+\approx (3.99\times10^{20}\ \mathrm{cm^{-3}})(0.6065)
+\approx\boxed{2.4\times10^{20}\ \mathrm{cm^{-3}}}.
+$$
 
 ### (c) Explain one departure from the Gaussian
 
