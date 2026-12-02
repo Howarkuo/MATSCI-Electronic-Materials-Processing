@@ -2337,13 +2337,13 @@ $$
 The sketch places a finite or infinite dopant source at the face of a semiconductor. For an infinite source with a fixed surface concentration, a semi-infinite initially pure crystal, and constant $D$:
 
 $$
-C(x,t)=C_0\operatorname{erfc}\!\left(\frac{x}{\sqrt{4Dt}}\right).
+C(x,t)=C_0\mathrm{erfc}\!\left(\frac{x}{\sqrt{4Dt}}\right).
 $$
 
 Here $C_0$ is the surface concentration, $x$ is the depth, and $t$ is time. The complementary error function is
 
 $$
-\operatorname{erfc}(y)=1-\operatorname{erf}(y)
+\mathrm{erfc}(y)=1-\operatorname{erf}(y)
 =1-\frac{2}{\sqrt{\pi}}\int_0^y e^{-z^2}\,dz,
 \qquad
 y=\frac{x}{2\sqrt{Dt}}.
