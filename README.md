@@ -3005,16 +3005,13 @@ An ion entering a substrate loses energy through collisions with the electron cl
 $$
 \frac{dE}{ds}
 =\underbrace{\left(\frac{dE}{ds}\right)_n}_{\text{nuclear stopping}}
-+
-\underbrace{\left(\frac{dE}{ds}\right)_{e^-}}_{\text{electronic stopping}}.
++\underbrace{\left(\frac{dE}{ds}\right)_{e^-}}_{\text{electronic stopping}}.
 $$
 
 The nuclear stopping relation is written as
 
 $$
-S_n(E)=\left(\frac{dE}{ds}\right)_n
-\propto \frac{Z_1 Z_2}{Z_1+Z_2}
-\left[\frac{M_1}{M_1+M_2}\right].
+S_n(E)=\left(\frac{dE}{ds}\right)_n\propto \frac{Z_1 Z_2}{Z_1+Z_2}\left[\frac{M_1}{M_1+M_2}\right].
 $$
 
 The handwritten equation gives a factor of $2.8\times10^{-}$ in parentheses. Subscript 1 refers to the ion, and subscript 2 refers to the host atom. $M$ is mass and $Z$ is atomic number.
@@ -3030,8 +3027,7 @@ where $k$ depends on the ion–host atom pair.
 Using the target atom number density $N_0$, the stopping-range integral takes the form
 
 $$
-R=\int_0^{s_{\mathrm{stop}}}ds
-=\frac{1}{N_0}\int_0^{E_{\mathrm{ion}}}\frac{dE}{S_n(E)+S_e(E)}.
+R=\int_0^{s_{\mathrm{stop}}}ds=\frac{1}{N_0}\int_0^{E_{\mathrm{ion}}}\frac{dE}{S_n(E)+S_e(E)}.
 $$
 
 > **Transcription note.** The handwritten energy integral shows $R$ as its upper limit. The expression above uses the incident ion energy $E_{\mathrm{ion}}$ because the integration variable is energy. The factor $1/N_0$ corresponds to treating $S_n$ and $S_e$ as stopping cross sections in this integral.
@@ -3050,8 +3046,7 @@ Collisions are stochastic, so the stopping range has a distribution.
 The implanted ion concentration at depth $x$ is approximated by
 
 $$
-N_i(x)=\frac{Q}{\sqrt{2\pi}\,\Delta R_p}
-\exp\!\left[-\frac{1}{2}\left(\frac{x-R_p}{\Delta R_p}\right)^2\right].
+N_i(x)=\frac{Q}{\sqrt{2\pi}\,\Delta R_p}\exp\!\left[-\frac{1}{2}\left(\frac{x-R_p}{\Delta R_p}\right)^2\right].
 $$
 
 | Symbol | Meaning |
@@ -3170,9 +3165,7 @@ $$
 The notes cite Flamm et al. for silicon-to-oxide selectivity in fluorine:
 
 $$
-S_{e,F}(\mathrm{Si}/\mathrm{SiO}_2)
-=4.74\exp\!\left(-\frac{0.055\,\mathrm{eV}}{k_BT}\right)
-\approx 0.6 \quad \text{at room temperature}.
+S_{e,F}(\mathrm{Si}/\mathrm{SiO}_2)=4.74\exp\!\left(-\frac{0.055\,\mathrm{eV}}{k_BT}\right)\approx 0.6 \quad \text{at room temperature}.
 $$
 
 > **Transcription note.** The selectivity expression above follows the handwritten notes. Dividing the two displayed etch-rate expressions gives a positive exponent, so the expressions on pages 15-4 and 15-5 are internally inconsistent as written.
