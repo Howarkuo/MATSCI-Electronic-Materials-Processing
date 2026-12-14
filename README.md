@@ -514,6 +514,11 @@ A larger conduction-band curvature in momentum space generally means a smaller e
 
 ## 2. Intrinsic and Extrinsic Semiconductors
 
+## How mobile charge carriers are generated in semiconductor and why doping increase conductivity
+There are three fundamental mechanisms:
+- Band-to-band excitation.
+- Donor ionization (n-type).
+- Acceptor ionization (p-type).
 ### 2.1 Electron–hole pair generation
 
 - Absorption of a photon can excite an electron from the valence band into the conduction band, leaving behind a **hole** in the valence band.
