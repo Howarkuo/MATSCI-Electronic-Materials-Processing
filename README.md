@@ -250,6 +250,9 @@ For the same relaxation time:
 The small electron effective mass of GaAs is one reason it is attractive for high-speed and high-frequency semiconductor devices. Actual mobility also depends on scattering mechanisms.
 ### 1.3 Trends in semiconductor bandgaps
 
+<img width="1071" height="753" alt="Screenshot 2026-12-14 at 11 07 57 AM" src="https://github.com/user-attachments/assets/039cc533-e1db-4dfd-8944-7d9e38c228a3" />
+
+
 **Temperature dependence (common trend):** Semiconductor bandgaps usually decrease as temperature increases, due to electron–phonon interactions and lattice expansion. A widely used *empirical approximation* is the Varshni relation:
 
 $$
@@ -262,24 +265,252 @@ where $\alpha$ and $\beta$ are material-dependent fitting parameters.
 
 ### 1.4 Semiconductor alloys: Vegard's law and bandgap bowing
 
-For an alloy $A_{1-x}B_x$ with composition $0\le x\le1$:
+**Main concept:** By changing the chemical composition of a semiconductor, we can engineer its crystal structure, bandgap, and electronic properties. Alloying is particularly useful when designing semiconductor materials for optoelectronics, high-speed devices, and epitaxial growth.
 
-**Vegard's law** (approximate linear lattice-constant interpolation):
+#### 1.4.1 Isovalent alloying
+
+Isovalent alloying is the mixing of semiconductor constituents by substituting atoms with other atoms having the same nominal number of valence electrons. For example, sulfur (S), selenium (Se), and tellurium (Te) are all Group 16 (VI) elements with six valence electrons.
+
+| Element | Atomic number | Valence electrons |
+|---|---:|---:|
+| S | 16 | 6 |
+| Se | 34 | 6 |
+| Te | 52 | 6 |
+
+When ZnSe is alloyed with ZnTe, some Se atoms on the anion sublattice are replaced by Te atoms:
 
 $$
-\boxed{a(x)\approx(1-x)a_A+xa_B}
+\boxed{\mathrm{ZnSe}_{1-x}\mathrm{Te}_x,\qquad 0\le x\le 1}
 $$
 
-**Bandgap bowing** (composition-dependent gap):
+- $x=0$: pure ZnSe.
+- $x=0.5$: $\mathrm{ZnSe}_{0.5}\mathrm{Te}_{0.5}$.
+- $x=1$: pure ZnTe.
+
+A similar example is $\mathrm{ZnSe}_{1-x}\mathrm{S}_x$, in which S replaces Se.
+
+**Composition convention:** In these formulas, $x$ is the fraction of anion lattice sites occupied by the substituting element (equivalently, the constituent mole fraction for the ideal pseudobinary mixture). It is not generally the weight fraction. The lecture slide's reference to weight fractions should be interpreted with this distinction in mind.
+
+**Alloying versus doping**
+
+| Property | Isovalent alloying | Donor/acceptor doping |
+|---|---|---|
+| Example | ZnSe–ZnTe | Si doped with P or B |
+| Substituting atoms | Same nominal valence | Different nominal valence |
+| Main purpose | Engineer intrinsic material properties | Control carrier concentration |
+| Principal effects | Lattice constant, bandgap, band dispersion | Electron/hole concentration and Fermi level |
+
+Isovalent substitution does not inherently introduce excess electrons or holes through the usual shallow-donor or shallow-acceptor mechanism. Alloy disorder and defects can nevertheless affect carrier transport and electronic states.
+
+#### 1.4.2 Vegard's law: lattice constant versus composition
+
+The lattice constant $a$ describes the characteristic dimension of the crystal unit cell. For a substitutional alloy between structurally compatible constituents $A$ and $B$, Vegard's law approximates the lattice constant by linear interpolation:
 
 $$
-\boxed{E_g(x)=(1-x)E_{g,A}+xE_{g,B}-b\,x(1-x)}
+\boxed{a(x)\approx (1-x)a_A+xa_B}
 $$
 
-where $b$ is the bowing parameter (typically expressed in eV). The formula allows a nonlinear bandgap even if the lattice constant approximately follows Vegard's law.
+| Parameter | Physical meaning |
+|---|---|
+| $a_A$ | Lattice constant of pure constituent A |
+| $a_B$ | Lattice constant of pure constituent B |
+| $x$ | Fraction of constituent B |
+| $a(x)$ | Predicted relaxed alloy lattice constant |
 
-- Example: $\mathrm{ZnSe}_{1-x}\mathrm{S}_x$ (substitution of S for Se on the anion sublattice).
-- Applications: bandgap engineering, optoelectronics, LEDs, lasers, photodetectors, and photovoltaics.
+At $x=0.5$, $a(x)\approx(a_A+a_B)/2$.
+
+**Physical meaning:** When atoms of different sizes substitute for one another, their preferred bonding distances differ. The average lattice dimension may change approximately linearly with composition even though individual bonds are locally distorted. Vegard's law is empirical, not exact; ordering, strain, local relaxation, phase changes, and nonideal interactions can cause deviations. Use endpoint lattice constants for the same relevant crystal structure and temperature. A coherently strained epitaxial film may have lattice parameters different from its relaxed bulk value.
+
+#### 1.4.3 Bandgap bowing: bandgap versus composition
+
+The semiconductor bandgap is the energy difference between the conduction-band minimum and the valence-band maximum:
+
+$$
+E_g=E_C-E_V
+$$
+
+If alloying behaved as an ideal linear mixture, its bandgap would be:
+
+$$
+E_{g,\mathrm{linear}}(x)=(1-x)E_{g,A}+xE_{g,B}
+$$
+
+In reality, the electronic structure often changes nonlinearly with composition. A common empirical model adds a bowing correction:
+
+$$
+\boxed{E_g(x)=\underbrace{(1-x)E_{g,A}+xE_{g,B}}_{\text{linear interpolation}}-\underbrace{b\,x(1-x)}_{\text{bowing correction}}}
+$$
+
+<img width="698" height="817" alt="Screenshot 2026-12-14 at 11 23 21 AM" src="https://github.com/user-attachments/assets/a58167a5-3c74-4771-bb6d-420f042a72ab" />
+
+
+| Parameter | Physical meaning | Unit |
+|---|---|---|
+| $E_{g,A}$ | Bandgap of pure constituent A | eV |
+| $E_{g,B}$ | Bandgap of pure constituent B | eV |
+| $x$ | Composition of B | Dimensionless |
+| $b$ | Bandgap bowing parameter | eV |
+| $E_g(x)$ | Predicted alloy bandgap | eV |
+
+The sign convention in this equation is important:
+
+- $b=0$: linear interpolation.
+- $b>0$: alloy bandgap is below the straight line connecting the pure materials (downward bowing relative to that line).
+- $b<0$: alloy bandgap is above that straight line.
+- At $x=0$ and $x=1$, the correction vanishes, so the model recovers both pure-material bandgaps.
+- For a constant $b$, the magnitude of the correction is greatest at $x=0.5$:
+
+$$
+\boxed{\max_{0\le x\le1}|b\,x(1-x)|=\frac{|b|}{4}}
+$$
+
+For positive $b$, the second derivative is positive, even though the curve bows below the linear interpolation:
+
+$$
+\frac{dE_g}{dx}=E_{g,B}-E_{g,A}-b(1-2x),
+\qquad
+\frac{d^2E_g}{dx^2}=2b
+$$
+
+The bowing parameter represents the departure from ideal linear mixing; it is not a bandgap by itself, and it is not necessarily constant over all compositions or temperatures. The constant-$b$ model is an approximation for a specified alloy system and conditions.
+
+#### 1.4.4 Why does bandgap bowing occur physically?
+
+The alloy is not merely an arithmetic average of two pure semiconductor materials. The band edges emerge from quantum-mechanical interactions between atoms in the crystal.
+
+1. **Atomic size and lattice mismatch:** S, Se, and Te have different atomic sizes and preferred bond lengths. Substitution can distort the local crystal lattice, changing bond angles, bond lengths, and orbital overlap.
+2. **Electronic structure and chemical bonding mismatch:** Different constituents have different orbital energies, electronegativities, and bonding characteristics. Their interaction changes the energies of the bonding and antibonding electronic states that contribute to the valence and conduction bands. The two band edges need not shift by the same amount.
+3. **Alloy disorder and local relaxation:** Random occupation of lattice sites creates distinct local chemical environments and a spatially varying crystal potential. Electronic states respond to these environments, producing further deviations from an ideal average crystal.
+
+A larger mismatch between constituents can lead to stronger bowing, but it is not a universal rule: the detailed band structure, chemical interactions, and possible changes in the relevant band extrema also matter.
+
+**Key physical insight:** A lattice constant may approximately follow a linear mixing law while the bandgap follows a nonlinear relationship, because crystal geometry and electronic energy levels are different physical properties.
+
+#### 1.4.5 Worked example: ZnSe–ZnTe alloy
+
+Using approximate endpoint values from the MATSCI 123 alloying lecture slide (red ZnSe–ZnTe dataset):
+
+$$
+E_{g,\mathrm{ZnSe}}\approx2.70\ \mathrm{eV},\qquad
+E_{g,\mathrm{ZnTe}}\approx2.25\ \mathrm{eV},\qquad
+b\approx1.20\ \mathrm{eV}
+$$
+
+For $\mathrm{ZnSe}_{1-x}\mathrm{Te}_x$:
+
+$$
+E_g(x)\approx2.70(1-x)+2.25x-1.20x(1-x)
+$$
+
+At $x=0.5$:
+
+$$
+E_{g,\mathrm{linear}}=2.70(0.5)+2.25(0.5)=2.475\ \mathrm{eV}
+$$
+
+$$
+b\,x(1-x)=1.20(0.5)(0.5)=0.300\ \mathrm{eV}
+$$
+
+$$
+\boxed{E_g(0.5)\approx2.175\ \mathrm{eV}}
+$$
+
+| ZnTe fraction $x$ | Linear bandgap (eV) | Bowing correction (eV) | Predicted alloy bandgap (eV) |
+|---:|---:|---:|---:|
+| 0.00 | 2.700 | 0.000 | 2.700 |
+| 0.25 | 2.588 | 0.225 | 2.363 |
+| 0.50 | 2.475 | 0.300 | 2.175 |
+| 0.75 | 2.363 | 0.225 | 2.138 |
+| 1.00 | 2.250 | 0.000 | 2.250 |
+
+These are model predictions from rounded lecture-slide inputs, not independent experimental measurements.
+
+The predicted minimum can be found by setting $dE_g/dx=0$:
+
+$$
+x_{\min}=\frac{1}{2}+\frac{E_{g,A}-E_{g,B}}{2b}
+$$
+
+For $b>0$, this expression represents an interior minimum only if $0<x_{\min}<1$; otherwise the minimum lies at an endpoint. Here:
+
+$$
+x_{\min}=0.5+\frac{2.70-2.25}{2(1.20)}=0.6875
+$$
+
+$$
+\boxed{E_g(x_{\min})\approx2.133\ \mathrm{eV}}
+$$
+
+This demonstrates that sufficiently strong positive bowing can produce an alloy whose bandgap is smaller than that of either pure constituent. Note that the minimum bandgap need not occur at $x=0.5$, even though the bowing correction is largest there.
+
+**Interpretation of the two curves in the lecture slide**
+
+| Alloy system | Bowing parameter indicated on graph | Temperature | Interpretation |
+|---|---:|---:|---|
+| ZnS–ZnSe | 0.4 eV | 2 K | Weaker downward bowing |
+| ZnSe–ZnTe | 1.2 eV | 295 K | Stronger downward bowing |
+
+The ZnSe–ZnTe system exhibits a larger deviation from linear interpolation in the displayed curves. Note that the two datasets are measured at different temperatures, so their ZnSe endpoint energies cannot be assumed to be identical. Use bandgaps and bowing parameters at consistent conditions when performing quantitative calculations.
+
+#### 1.4.6 Applications in semiconductor materials processing
+
+| Application | Property to engineer | Role of alloy composition |
+|---|---|---|
+| LEDs and laser diodes | Bandgap and band structure | Tune the emission wavelength and optical transition properties |
+| Photodetectors and photovoltaics | Bandgap | Tune spectral absorption and detection range |
+| Epitaxy (MBE, MOCVD) | Lattice constant | Match film and substrate lattice parameters and manage strain or defects |
+| High-speed transistors | Band dispersion and effective mass | Tailor carrier transport, while accounting for alloy-disorder and other scattering mechanisms |
+
+For near-band-edge photon emission or absorption, the characteristic wavelength is approximately:
+
+$$
+\lambda\approx\frac{hc}{E_g},
+\qquad
+\lambda\,[\mathrm{nm}]\approx\frac{1240}{E_g\,[\mathrm{eV}]}
+$$
+
+A smaller bandgap corresponds to a longer characteristic wavelength. Actual optical emission and absorption also depend on bandgap type, optical selection rules, carrier populations, and other effects.
+
+When growing epitaxial alloys, the relaxed lattice mismatch relative to a substrate may be estimated by:
+
+$$
+f=\frac{a_{\mathrm{film}}-a_{\mathrm{sub}}}{a_{\mathrm{sub}}}
+$$
+
+Changing alloy composition changes the relaxed lattice constant and can help reduce lattice mismatch. Excessive mismatch can generate strain and, depending on film thickness and growth conditions, misfit dislocations. Thus, both electronic and crystallographic design constraints must be considered.
+
+#### 1.4.7 Do not confuse bandgap bowing with band curvature
+
+These are two different energy relationships:
+
+| Concept | Independent variable | Curvature | Physical property |
+|---|---|---|---|
+| Bandgap bowing | Composition $x$ | $d^2E_g/dx^2=2b$ (constant-$b$ model) | Sensitivity of the bandgap to alloy composition |
+| Electronic band curvature | Wavevector $k$ | $d^2E/dk^2$ | Carrier effective mass |
+
+For the one-dimensional electronic band:
+
+$$
+\boxed{m^*=\frac{\hbar^2}{d^2E/dk^2}}
+$$
+
+A larger conduction-band curvature in momentum space generally means a smaller effective mass near the band minimum. A larger positive bandgap bowing parameter, however, does **not** directly imply a larger or smaller effective mass.
+
+#### 1.4.8 Exam takeaways
+
+- Isovalent alloying substitutes elements of the same nominal valence to modify intrinsic material properties.
+- Vegard's law approximates lattice constant as a linear function of composition.
+- The bandgap bowing parameter describes the nonlinear deviation of the alloy bandgap from linear interpolation.
+- Positive $b$ lowers the bandgap relative to linear interpolation, with the largest correction at $x=0.5$.
+- Strong bowing can produce a bandgap below both constituent bandgaps.
+- Bandgap bowing in composition space is distinct from electronic band curvature in reciprocal space.
+- Alloy composition is a materials-design variable for optical response, carrier transport, lattice matching, and semiconductor device integration.
+
+**Overall concept:** Alloy composition → crystal structure and atomic bonding → electronic band structure and lattice constant → optical, electrical, and epitaxial properties.
+
+*Source: MATSCI 123 alloying lecture slide (L1 slides 21–23; L4 slide 17), as supplied in the discussion; numerical endpoint values are approximate readings from the plotted data.*
+
 
 ## 2. Intrinsic and Extrinsic Semiconductors
 
