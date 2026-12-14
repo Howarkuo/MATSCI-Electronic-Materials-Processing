@@ -2440,6 +2440,7 @@ SiH4g→Sis+2H2g
 (a) Surface reaction-controlled CVD is limited by the chemical reaction at the substrate (\(k_s\ll h_g\)), while diffusion-controlled CVD is limited by reactant transport through the gas boundary layer (\(k_s\gg h_g\)).
 
 (b)
+
 $$
 \boxed{\frac{R_{800}}{R_{700}}=7.94}\
 $$
@@ -2703,7 +2704,9 @@ where $A_P$ has units of $(\mathrm{pressure}\cdot\mathrm{length})^{-1}$, $B_P$ h
 
 The nominal average electric field before breakdown is
 
-$$\boxed{|\mathcal E|\approx\frac{V}{d}=\frac{500\ \mathrm V}{5.0\ \mathrm{cm}}=100\ \mathrm{V/cm}}.$$
+$$
+\boxed{|\mathcal E|\approx\frac{V}{d}=\frac{500\ \mathrm V}{5.0\ \mathrm{cm}}=100\ \mathrm{V/cm}}.
+$$
 
 **(b) Why not arbitrarily low or high pressure?** At low $P$, the mean free path becomes long and ionizing collisions are too rare. At high $P$, electrons undergo many collisions and may not acquire sufficient ionization energy between them at fixed voltage and gap. Thus the breakdown voltage generally has a minimum versus $Pd$ (Paschen curve).
 
