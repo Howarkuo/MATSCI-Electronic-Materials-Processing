@@ -186,6 +186,68 @@ $$
 
 <img width="624" height="609" alt="Screenshot 2026-10-25 at 12 31 03 AM" src="https://github.com/user-attachments/assets/eb0ce51d-37e5-44a0-8d9b-d2fa48c66b58" />
 
+<img width="1012" height="700" alt="Screenshot 2026-12-14 at 10 54 48 AM" src="https://github.com/user-attachments/assets/cd57ade5-4fcc-4f49-ab94-38faf9d2eea0" />
+
+### Crystal structure → Electronic band structure → Band curvature → Effective mass → Carrier mobility → Electrical conductivity.
+### Example: Silicon vs. GaAs
+
+* **For silicon:**
+  $$m_n^* = 0.26m_0$$
+
+* **For GaAs:**
+  $$m_n^* = 0.068m_0$$
+
+This does not mean that an electron inside GaAs physically loses 93.2% of its rest mass. Instead, its response to an applied force is equivalent to that of a free particle with 6.8% of the electron rest mass.
+
+According to Newton's second law:
+
+$$
+[a = \frac{F}{m^*}]
+$$
+
+Under the same applied force:
+
+$$
+[\frac{a_{\mathrm{GaAs}}}{a_{\mathrm{Si}}} = \frac{0.26}{0.068} = 3.82]
+$$
+
+The electron in GaAs accelerates approximately 3.82 times faster than the electron in silicon, based on these effective masses.
+
+## 3. Why Do Different Materials Have Different Effective Masses?
+
+Different semiconductor materials have different:
+- Crystal structures
+- Atomic orbital interactions
+- Chemical bonding
+- Periodic crystal potentials
+
+$$
+[\frac{d^2E}{dk^2} = \frac{\hbar^2}{m^*}]
+$$
+
+<img width="760" height="586" alt="Screenshot 2026-12-14 at 11 00 58 AM" src="https://github.com/user-attachments/assets/8172ba93-b678-4e02-b422-ca489e2d91f2" />
+
+
+GaAs has the largest conduction band curvature in this simplified comparison, while GaP has the smallest.
+
+### Engineering significance: carrier mobility
+
+$$
+[\boxed{\mu=\frac{q\tau}{m^*}}]
+$$ 
+
+Where tau is the momentum relaxation time.
+
+For the same relaxation time:
+
+| Material | Relative electron acceleration vs. free electron |
+| :--- | :--- |
+| GaAs | 14.71× |
+| Ge | 8.33× |
+| Si | 3.85× |
+| GaP | 1.22× |
+
+The small electron effective mass of GaAs is one reason it is attractive for high-speed and high-frequency semiconductor devices. Actual mobility also depends on scattering mechanisms.
 ### 1.3 Trends in semiconductor bandgaps
 
 **Temperature dependence (common trend):** Semiconductor bandgaps usually decrease as temperature increases, due to electron–phonon interactions and lattice expansion. A widely used *empirical approximation* is the Varshni relation:
