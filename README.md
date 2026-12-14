@@ -519,6 +519,17 @@ There are three fundamental mechanisms:
 - Band-to-band excitation.
 - Donor ionization (n-type).
 - Acceptor ionization (p-type).
+
+
+| Property | Intrinsic | N-type | P-type |
+| :--- | :--- | :--- | :--- |
+| **Dopant** | None significant | Donor | Acceptor |
+| **Carrier concentration** | $n = p = n_i$ | $n > p$ | $p > n$ |
+| **Majority carrier** | Neither | Electron | Hole |
+| **Remaining fixed dopant charge** | None significant | Positive | Negative |
+| **Net bulk charge** | Neutral | Neutral | Neutral |
+
+
 ### 2.1 Electron–hole pair generation
 
 - Absorption of a photon can excite an electron from the valence band into the conduction band, leaving behind a **hole** in the valence band.
