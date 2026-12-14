@@ -164,6 +164,9 @@ Here $E_C$ and $E_V$ denote the relevant band edges, not entire bands.
 
 ### 1.2 Reciprocal lattice and $E(k)$ diagrams
 
+<img width="657" height="594" alt="Screenshot 2026-12-14 at 10 49 08 AM" src="https://github.com/user-attachments/assets/8207819b-3e35-4725-ab2c-69275a340291" />
+
+
 - The real-space crystal lattice is periodic, and reciprocal-space vectors describe this periodicity in wavevector space.
 - For a lattice translation $\mathbf R$ and reciprocal-lattice vector $\mathbf G$, $e^{i\mathbf G\cdot\mathbf R}=1$.
 - A Bloch electron is labeled by a **crystal wavevector** $\mathbf k$; its crystal momentum is $\hbar\mathbf k$ (defined modulo a reciprocal-lattice vector), which is not generally identical to mechanical momentum.
