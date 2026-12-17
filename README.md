@@ -549,8 +549,23 @@ $$
 | n-type | P, As, Sb (donors) | Donor level $E_D$ slightly below $E_C$ | Electrons | $D^+$ |
 | p-type | B, Al (acceptors) | Acceptor level $E_A$ slightly above $E_V$ | Holes | $A^-$ |
 
+
+
 - **Extrinsic** semiconductors are intentionally doped with donors and/or acceptors.
 - With fully ionized dopants and in thermal equilibrium, charge neutrality gives:
+
+### Charge Neutrality Equation
+
+<img width="632" height="440" alt="Screenshot 2026-12-17 at 12 40 12 AM" src="https://github.com/user-attachments/assets/6b2905eb-c292-4831-aff9-9c4f02025a60" />
+<img width="655" height="499" alt="Screenshot 2026-12-17 at 12 40 01 AM" src="https://github.com/user-attachments/assets/db17d034-79ec-4657-9c01-28e82b77afbb" />
+<img width="678" height="624" alt="Screenshot 2026-12-17 at 12 39 54 AM" src="https://github.com/user-attachments/assets/f76b5bc7-d014-4a09-9320-ea8524746112" />
+
+
+* **$p$**: Concentration of **holes** (positively charged mobile carriers) in the valence band.
+* **$N_D^+$** (or **$N_G^+$**): Concentration of **ionized donor atoms** (fixed positive charges left behind after donating an electron).
+* **$n$**: Concentration of **electrons** (negatively charged mobile carriers) in the conduction band.
+* **$N_A^-$**: Concentration of **ionized acceptor atoms** (fixed negative charges formed after accepting an electron).
+
 
 $$
 \boxed{p+N_D^+=n+N_A^-}
